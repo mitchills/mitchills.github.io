@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Clinic Growth System</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE confident and clear, like a Google or Instagram marketing explainer
+   IDEA one system, four parts, shown as a ring with the clinic's growth at the hub
+   PICTURE ring chart centre, two cards left and two right, each joined to its segment by a line
+   COLOUR agency-dashboard palette: blue, purple, green, amber on a soft blue-grey page
+   TYPE Inter, weight carries the hierarchy
+   LAYOUT cards + ring + cards on laptop; ring then stacked cards under 940px */
+:root{color-scheme:light;
+--bg:#EEF3FB;--card:#fff;--ink:#1B2559;--mut:#5F6C8F;--line:#E6ECF7;--blue:#4C7DFF;--pur:#7C5CFC;--grn:#2FBF8A;--amb:#F5A524;
+--sh:0 8px 30px rgba(44,76,160,.07);--sans:'Inter',system-ui,sans-serif}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 var(--sans);overflow-x:clip;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1560px;margin:0 auto;padding:64px max(1.5vw,16px) 72px}
+header{text-align:center;margin:0 0 48px}
+h1{font-weight:700;font-size:clamp(34px,4.6vw,52px);line-height:1.08;letter-spacing:-.025em;margin:0}
+.lead{font-size:18px;line-height:1.5;color:var(--mut);margin:0}
+.model{display:grid;grid-template-columns:minmax(0,400px) minmax(0,380px) minmax(0,400px);justify-content:center;grid-template-areas:"a w b" "c w d";gap:32px 44px;align-items:center}
+.wheel{grid-area:w}.wheel svg{display:block;width:100%;height:auto}
+.card{position:relative;background:#fff;border-radius:24px;box-shadow:var(--sh);padding:22px 24px 24px;border-top:5px solid var(--a)}
+.card.a{grid-area:a}.card.b{grid-area:b}.card.c{grid-area:c}.card.d{grid-area:d}
+.card::after{content:"";position:absolute;top:50%;width:70px;height:2px;background:var(--a);transform:translateY(-1px)}
+.card.a::after,.card.c::after{left:100%}
+.card.b::after,.card.d::after{right:100%}
+.card::before{content:"";position:absolute;top:50%;width:12px;height:12px;border-radius:50%;background:var(--a);transform:translateY(-50%);box-shadow:0 0 0 4px #fff;z-index:2}
+.card.a::before,.card.c::before{left:calc(100% + 64px)}
+.card.b::before,.card.d::before{right:calc(100% + 64px)}
+.logos{display:flex;gap:8px;margin-bottom:18px}
+.lg{width:40px;height:40px;border-radius:50%;background:#fff;box-shadow:0 2px 10px rgba(44,76,160,.14);display:grid;place-items:center}
+.lg svg{width:22px;height:22px;display:block}
+h2{font-size:22px;font-weight:700;line-height:1.2;letter-spacing:-.01em;margin:0 0 12px}
+.card p{margin:0 0 20px;font-size:15px;color:var(--mut);white-space:nowrap}
+.chips{display:flex;flex-wrap:nowrap;gap:6px}
+.chip{background:color-mix(in srgb,var(--a) 12%,#fff);border-radius:20px;padding:5px 9px;font-size:12px;font-weight:600;white-space:nowrap}
+@media(max-width:1100px){.card::after,.card::before{display:none}.model{gap:24px 40px}.card p{white-space:normal}.chips{flex-wrap:wrap}}
+@media(max-width:940px){.model{grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-areas:"w w" "a b" "c d"}.wheel{max-width:420px;justify-self:center;width:100%}}
+@media(max-width:600px){.model{grid-template-columns:minmax(0,1fr);grid-template-areas:"w" "a" "b" "c" "d"}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<h1>The Clinic Growth System</h1>
+</header>
+<div class="model" id="m"><div class="wheel"><svg id="w" viewBox="0 0 440 440" role="img" aria-label="Clinic Growth System in the centre of a ring split into Paid Search, Paid Social, Organic Search, and Analytics and Reporting"></svg></div></div>
+</div>
+<script>
+{
+const I={
+google:'<svg viewBox="0 0 24 24"><g fill="none" stroke-width="3.6"><path d="M17.66 6.34A8 8 0 0 0 4.48 9.26" stroke="#EA4335"/><path d="M4.48 9.26A8 8 0 0 0 6.34 17.66" stroke="#FBBC04"/><path d="M6.34 17.66A8 8 0 0 0 17.66 17.66" stroke="#34A853"/><path d="M17.66 17.66A8 8 0 0 0 20 12H12" stroke="#4285F4"/></g></svg>',
+gads:'<svg viewBox="0 0 24 24"><path d="M11.500 4.500 19 19" stroke="#4285F4" stroke-width="5.200" stroke-linecap="round" fill="none"/><path d="M12.500 4.500 6 15.500" stroke="#FBBC04" stroke-width="5.200" stroke-linecap="round" fill="none"/><circle cx="5" cy="19.500" r="3" fill="#34A853"/></svg>',
+yt:'<svg viewBox="0 0 24 24"><rect x="1.500" y="4.500" width="21" height="15" rx="4.500" fill="#FF0000"/><path d="M10 9v6l5.200-3z" fill="#fff"/></svg>',
+gsc:'<svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="6.800" fill="#fff" stroke="#4285F4" stroke-width="2.600"/><path d="M15 15l6 6" stroke="#4285F4" stroke-width="3" stroke-linecap="round"/><rect x="6.500" y="10" width="2" height="3.500" rx=".6" fill="#34A853"/><rect x="9.200" y="7.500" width="2" height="6" rx=".6" fill="#FBBC04"/><rect x="11.900" y="9" width="2" height="4.500" rx=".6" fill="#EA4335"/></svg>',
+insta:'<svg viewBox="0 0 24 24"><defs><linearGradient id="ig" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#FEDA75"/><stop offset=".35" stop-color="#FA7E1E"/><stop offset=".6" stop-color="#D62976"/><stop offset=".85" stop-color="#962FBF"/><stop offset="1" stop-color="#4F5BD5"/></linearGradient></defs><rect x="2" y="2" width="20" height="20" rx="6" fill="url(#ig)"/><circle cx="12" cy="12" r="4.4" fill="none" stroke="#fff" stroke-width="1.9"/><circle cx="17.3" cy="6.7" r="1.2" fill="#fff"/></svg>',
+fb:'<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="11" fill="#1877F2"/><path d="M13.3 22v-7.6h2.5l.4-3h-2.9V9.5c0-.9.3-1.4 1.5-1.4h1.5V5.4c-.3 0-1.2-.1-2.2-.1-2.2 0-3.7 1.3-3.7 3.8v2.2H8v3h2.4V22z" fill="#fff"/></svg>',
+meta:'<svg viewBox="0 0 24 24"><path d="M12 12c-2-3.2-3.8-5-6-5a4.6 4.6 0 0 0 0 10c2.2 0 4-1.8 6-5s3.8-5 6-5a4.6 4.6 0 0 1 0 10c-2.2 0-4-1.8-6-5z" fill="none" stroke="#0866FF" stroke-width="2.6" stroke-linejoin="round"/></svg>',
+maps:'<svg viewBox="0 0 24 24"><path d="M12 1.5a7.5 7.5 0 0 0-7.5 7.5c0 5.5 7.5 13.5 7.5 13.5s7.5-8 7.5-13.5A7.5 7.5 0 0 0 12 1.5z" fill="#EA4335"/><circle cx="12" cy="9" r="2.8" fill="#fff"/></svg>',
+ga4:'<svg viewBox="0 0 24 24"><rect x="15" y="2" width="6" height="20" rx="3" fill="#F9AB00"/><rect x="8.7" y="8.5" width="6" height="13.5" rx="3" fill="#E37400"/><circle cx="5" cy="19" r="3" fill="#E37400"/></svg>',
+gtm:'<svg viewBox="0 0 24 24"><path d="M12 1.5 22.5 12 12 22.5 1.5 12z" fill="#8AB4F8"/><path d="M12 6.5 17.5 12 12 17.5 6.5 12z" fill="#4285F4"/><circle cx="12" cy="12" r="2.2" fill="#fff"/></svg>'
+};
+const S=[
+{k:'a',a:'--blue',n:'Google Ads',d:'Personalised ads to local people searching Google.',l:['google','gads','yt'],c:['Search Ads','P Max Ads','Ad Copy','Landing Pages']},
+{k:'b',a:'--pur',n:'Meta Ads',d:'Attention-grabbing ads on Instagram & Facebook.',l:['insta','fb','meta'],c:['Landing Pages','Videos','Booking Ads','Awareness']},
+{k:'c',a:'--grn',n:'Organic Search',d:'Showing up on Google, Maps and AI without ads.',l:['google','maps','gsc'],c:['Website','AI Search','Maps & Reviews','Blogs']},
+{k:'d',a:'--amb',n:'Analytics & Reporting',d:'See what’s working and plan based on data.',l:['ga4','gtm'],c:['Dashboard','Booking Tracking','Analytics']}
+];
+const esc=x=>String(x).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+document.getElementById('m').insertAdjacentHTML('afterbegin',S.map(x=>`<div class="card ${x.k}" style="--a:var(${x.a})"><div class="logos">${x.l.map(k=>`<span class="lg">${I[k]}</span>`).join('')}</div><h2>${esc(x.n)}</h2><p>${esc(x.d)}</p><div class="chips">${x.c.map(c=>`<span class="chip">${esc(c)}</span>`).join('')}</div></div>`).join(''));
+const c=220,R=214,r=108,gap=5,D=Math.PI/180;
+const pt=(rad,a)=>[c+rad*Math.cos(a),c+rad*Math.sin(a)];
+const arc=(a0,a1)=>{const g=gap/R,gi=gap/r;const [x1,y1]=pt(R,a0+g),[x2,y2]=pt(R,a1-g),[x3,y3]=pt(r,a1-gi),[x4,y4]=pt(r,a0+gi);return `M${x1} ${y1}A${R} ${R} 0 0 1 ${x2} ${y2}L${x3} ${y3}A${r} ${r} 0 0 0 ${x4} ${y4}Z`};
+const Q=[[180,270,'--blue',['Google','Ads']],[270,360,'--pur',['Meta','Ads']],[0,90,'--amb',['Analytics &amp;','Reporting']],[90,180,'--grn',['Organic','Search']]];
+let s='<defs><clipPath id="hc"><circle cx="220" cy="220" r="96"/></clipPath><filter id="hb" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="26"/></filter><filter id="ts"><feDropShadow dx="0" dy="1" stdDeviation="2" flood-color="#1B2559" flood-opacity=".45"/></filter><linearGradient id="hub" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4C7DFF"/><stop offset="1" stop-color="#7C5CFC"/></linearGradient></defs>';
+Q.forEach(([a0,a1,v,t])=>{const m=(a0+a1)/2*D,[ix,iy]=pt((R+r)/2,m);
+s+=`<path d="${arc(a0*D,a1*D)}" fill="var(${v})"/><text x="${ix.toFixed(1)}" y="${(iy-4).toFixed(1)}" text-anchor="middle" font-size="19" font-weight="700" style="font-family:var(--sans);fill:#fff">${t[0]}</text><text x="${ix.toFixed(1)}" y="${(iy+19).toFixed(1)}" text-anchor="middle" font-size="19" font-weight="700" style="font-family:var(--sans);fill:#fff">${t[1]}</text>`});
+s+=`<g clip-path="url(#hc)"><g filter="url(#hb)"><rect x="${c-r}" y="${c-r}" width="${r}" height="${r}" fill="#4C7DFF"/><rect x="${c}" y="${c-r}" width="${r}" height="${r}" fill="#7C5CFC"/><rect x="${c}" y="${c}" width="${r}" height="${r}" fill="#F5A524"/><rect x="${c-r}" y="${c}" width="${r}" height="${r}" fill="#2FBF8A"/></g></g>`+['Clinic','Growth','System'].map((w,i)=>`<text x="${c}" y="${c-14+i*27}" text-anchor="middle" font-size="26" font-weight="700" filter="url(#ts)" style="font-family:var(--sans);fill:#fff;letter-spacing:-.01em">${w}</text>`).join('');
+document.getElementById('w').innerHTML=s;
+}
+</script>
+</body>
+</html>
