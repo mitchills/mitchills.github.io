@@ -1,0 +1,63 @@
+/* Brand type: Avega Italic (headings) + Poppins (body), as on stepzfitnessfranchising.com.au */
+@font-face{font-family:'Avega';src:url('../fonts/Avega-Italic.woff2') format('woff2');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'Poppins';src:url('../fonts/poppins-400.woff2') format('woff2');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'Poppins';src:url('../fonts/poppins-500.woff2') format('woff2');font-weight:500;font-style:normal;font-display:swap}
+@font-face{font-family:'Poppins';src:url('../fonts/poppins-600.woff2') format('woff2');font-weight:600;font-style:normal;font-display:swap}
+@font-face{font-family:'Poppins';src:url('../fonts/poppins-700.woff2') format('woff2');font-weight:700;font-style:normal;font-display:swap}
+:root{--font:'Poppins',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;--head:'Avega','Poppins',sans-serif}
+h1,.intro h2{font-family:var(--head);font-weight:400;font-synthesis:none;letter-spacing:.01em;line-height:1.18;text-transform:uppercase}
+h1{font-size:clamp(1.7rem,4vw,2.9rem)}
+.intro h2{font-size:clamp(1.45rem,2.8vw,2.2rem)}
+h2{font-family:var(--font);font-weight:700;letter-spacing:-.02em;line-height:1.15;text-transform:none;font-size:clamp(1.6rem,3vw,2.4rem)}
+.stat b,.proof__stats div b,.pricebox b{font-family:var(--head);font-weight:400;letter-spacing:.02em}
+
+/* intro (hype summary) */
+.intro{background:#fff;padding:4.5rem 0 3.5rem;text-align:center}
+.intro .sec-head{margin:0 auto 2.4rem;max-width:760px}
+.intro .sec-head p{margin:1rem auto 0;max-width:720px;font-size:1.05rem}
+.why3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;margin-top:2.6rem;text-align:left}
+.why3 div{background:var(--grey);border-radius:var(--r);padding:1.6rem 1.5rem;border-top:4px solid var(--orange)}
+.why3 h3{font-size:1.05rem;margin-bottom:.5rem}
+.why3 p{font-size:.92rem;color:var(--ink-soft);max-width:none}
+.intro .stats{background:none;padding:0}
+.intro .stat b{color:var(--navy)}
+.intro .stat span{color:var(--ink-soft)}
+
+/* floating proof cards */
+.float{background:var(--navy-deep);padding:2.2rem 0;overflow:hidden}
+.float__track{display:flex;gap:1.1rem;width:max-content;animation:floatx 48s linear infinite}
+.float:hover .float__track{animation-play-state:paused}
+.fcard{flex:0 0 auto;width:290px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);border-radius:12px;padding:1.1rem 1.3rem;color:#fff}
+.fcard .stars{color:var(--orange);letter-spacing:2px;font-size:.9rem}
+.fcard b{display:block;font-size:1rem;line-height:1.3;margin:.2rem 0 .3rem;color:#fff}
+.fcard span{display:block;font-size:.82rem;color:rgba(255,255,255,.72);line-height:1.4}
+@keyframes floatx{to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.float__track{animation:none;flex-wrap:wrap;width:auto;justify-content:center;padding:0 1.5rem}}
+
+/* press strip: 2 rows on phones */
+.press--m{display:none}
+.proof__note{max-width:760px;margin:0 auto 2rem;text-align:center;color:var(--ink-soft);font-size:.9rem}
+
+/* Sam */
+.sam__badges{display:flex;flex-wrap:wrap;gap:.6rem;margin:1.2rem 0 1.4rem}
+.sam__badges span{border:1px solid rgba(208,230,242,.45);color:var(--pale);border-radius:999px;padding:.4rem .9rem;font-size:.78rem;font-weight:600}
+
+@media (max-width:900px){
+  .why3{grid-template-columns:1fr}
+}
+@media (max-width:600px){
+  .hero__eyebrow{display:none}
+  .hero{padding:3.7rem 0 2.4rem}
+  .hero__bg::after{background:linear-gradient(180deg,rgba(36,31,58,.98),rgba(36,31,58,.96))}
+  .ytwrap{order:1!important;margin:0 -1.5rem!important;border-radius:0!important;box-shadow:none}
+  .hero h1{margin-top:1.3rem}
+  .press--d{display:none}
+  .press--m{display:block;padding:1.4rem 0 1.6rem}
+  .press--m .container{display:block;padding:0 1rem}
+  .press--m .prow{overflow:hidden;margin:0 auto .9rem}
+  .press--m .prow img{display:block;height:auto;max-width:none}
+  .press--m .prow--1 img{width:182%}
+  .press--m .prow--2 img{width:222%;margin-left:-122%}
+  .intro{padding:3rem 0 2.4rem}
+  .fcard{width:250px}
+}
