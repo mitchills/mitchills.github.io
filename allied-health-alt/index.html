@@ -415,8 +415,11 @@ img{display:block;max-width:100%}
 @media (max-width:1099px){.s7 .h2 span::after{right:calc(12*var(--u))}}
 
 /* ===== ALT: system + timeline slides (deck style) ===== */
-.sys,.tl,.sys .in,.tl .in{min-height:0}.sys .in,.tl .in{display:flex;flex-direction:column;align-items:center;justify-content:center;padding:calc(52*var(--u)) calc(60*var(--u)) calc(56*var(--u))}.tl .in{padding-left:calc(28*var(--u));padding-right:calc(28*var(--u))}
-.slide.sv,.slide.sv .in{min-height:calc(100cqw*9/16*.82)}
+.sys,.tl,.sys .in,.tl .in{min-height:0}.sys .in,.tl .in{display:flex;flex-direction:column;align-items:center;justify-content:center;padding:calc(52*var(--u)) calc(60*var(--u)) calc(84*var(--u))}.tl .in{padding-left:calc(28*var(--u));padding-right:calc(28*var(--u))}
+.slide.sv,.slide.sv .in{min-height:calc(100cqw*9/16*.9)}
+.slide.s4,.slide.s4 .in{min-height:0}.s4 .in{padding-bottom:calc(70*var(--u))}
+.slide.s5,.slide.s5 .in{min-height:calc(100cqw*9/16*.9)}
+.slide.div{max-width:none}.slide.div,.div .in{min-height:calc(min(100cqw,1360px)*9/16*.75)}
 .sys h2,.tl h2{font-size:calc(46*var(--u)*var(--hs));text-align:center;margin-bottom:calc(40*var(--u))}
 .sys .mod{display:grid;grid-template-columns:calc(470*var(--u)) calc(380*var(--u)) calc(470*var(--u));grid-template-areas:"a w b" "c w d";gap:calc(32*var(--u)) calc(30*var(--u));align-items:center}
 .sys .sc.a{grid-area:a}.sys .sc.b{grid-area:b}.sys .sc.c{grid-area:c}.sys .sc.d{grid-area:d}
