@@ -1,0 +1,715 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<base href="../allied-health/">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Mastered Marketing · Proposal for Allied Health (alt)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Playfair+Display:ital,wght@0,400;0,500;1,400;1,500&display=swap" rel="stylesheet">
+<style>
+:root{--cream:#fbf7f0;--sand:#f3ece0;--dark:#2a2520;--gold:#b8892a;--ink:#1d1a17;--grey:#6b6762;--line:#e9e0d0;--blue:#1a62d6}
+*{box-sizing:border-box;margin:0;padding:0}
+html{background:var(--cream)}
+body{font-family:'Archivo',Helvetica,Arial,sans-serif;color:var(--grey);-webkit-font-smoothing:antialiased}
+h1,h2,h3,.pf{font-family:'Playfair Display',Georgia,serif;font-weight:500;letter-spacing:-.015em;color:var(--ink)}
+img{display:block;max-width:100%}
+/* Every slide is a 16:9 container. --u = 1 design pixel of the 1440 wide PDF. */
+.slide{container-type:inline-size;position:relative;width:100%;max-width:1360px;margin:0 auto;min-height:calc(100cqw*9/16);overflow:hidden;background:var(--cream);--u:calc(100cqw/1440);--hs:1}
+.slide>.in{position:relative;min-height:calc(100cqw*9/16);display:grid}
+.u{font-size:calc(22*var(--u))}
+.slide *{font-size:inherit}
+/* type scale */
+.kick{font-size:calc(16*var(--u));letter-spacing:.2em;text-transform:uppercase;color:var(--gold);font-weight:500;margin-bottom:calc(22*var(--u))}
+.h1{font-size:calc(66*var(--u)*var(--hs));line-height:1.12}
+.h2{font-size:calc(46*var(--u)*var(--hs));line-height:1.2}
+.h3{font-size:calc(34*var(--u)*var(--hs));line-height:1.25}
+.body{font-size:calc(25.5*var(--u));line-height:1.55;color:var(--grey)}
+.body p+p{margin-top:calc(26*var(--u))}
+.body em{font-style:italic}
+.gold-i{font-style:italic;color:var(--gold)}
+.col{display:flex;flex-direction:column;justify-content:center;padding:0 calc(90*var(--u))}
+.ph{background-size:cover;background-position:center;min-height:0}
+.logo{display:flex;align-items:center;gap:calc(14*var(--u));letter-spacing:.3em;text-transform:uppercase;font-size:calc(17*var(--u));color:var(--ink);margin-bottom:calc(42*var(--u))}
+.logo img{height:calc(38*var(--u));width:auto}
+.ticks{list-style:none;margin-top:calc(30*var(--u))}
+.ticks li{position:relative;padding-left:calc(36*var(--u));font-size:calc(23*var(--u));line-height:1.3;margin-bottom:calc(20*var(--u));color:var(--grey)}
+.ticks li::before{content:"";position:absolute;left:calc(2*var(--u));top:calc(5*var(--u));width:calc(10*var(--u));height:calc(18*var(--u));border:solid #3a3530;border-width:0 calc(3.5*var(--u)) calc(3.5*var(--u)) 0;transform:rotate(40deg) scale(.85)}
+.sq{list-style:none}
+.sq li{position:relative;padding-left:calc(40*var(--u));font-size:calc(27*var(--u));color:var(--ink);margin-bottom:calc(27*var(--u))}
+.sq li::before{content:"";position:absolute;left:0;top:calc(11*var(--u));width:calc(11*var(--u));height:calc(11*var(--u));border-radius:50%;background:var(--gold)}
+/* 1 hero */
+.s1 .in{grid-template-columns:34% 66%;background:linear-gradient(90deg,var(--sand) 0 15%,var(--cream) 15%)}
+.s1 .frame{position:absolute;left:calc(137*var(--u));top:calc(68*var(--u));width:calc(458*var(--u));height:calc(673*var(--u));background:#fff;padding:calc(14*var(--u))}
+.s1 .frame div{width:100%;height:100%}
+.s1 .col{position:absolute;left:calc(677*var(--u));right:calc(90*var(--u));top:0;bottom:calc(28*var(--u));padding:0}
+.s1 .h1{font-size:calc(60*var(--u)*var(--hs));line-height:1.13;letter-spacing:-.02em}
+.s1 .body{font-size:calc(27*var(--u));max-width:calc(640*var(--u));margin-top:calc(44*var(--u))!important}
+.s1 .logo{position:relative;top:calc(-4*var(--u))}
+/* 2 about */
+.s2 .in{grid-template-columns:1fr auto;align-items:center}
+.s2 .pic{height:calc(643*var(--u));width:auto;margin:0 calc(81*var(--u)) calc(34*var(--u)) 0}
+.s2 .logos{width:calc(675*var(--u));margin-top:calc(40*var(--u));background:#fff;padding:calc(18*var(--u));border-radius:calc(6*var(--u))}
+/* 3 */
+.s3 .in{grid-template-columns:35% 65%}
+.s3 .col{padding-left:calc(130*var(--u));padding-right:calc(150*var(--u))}
+.s3 .h2{font-size:calc(42*var(--u)*var(--hs));margin-bottom:calc(28*var(--u))}
+.s3 .body p+p{margin-top:calc(38*var(--u))}
+/* 4 from/to */
+.s4 .in{grid-template-columns:1fr 1fr;padding:calc(104*var(--u)) calc(189*var(--u)) 0;column-gap:0;align-content:start}
+.s4 .hd{font-family:'Playfair Display',serif;color:var(--ink);font-size:calc(36*var(--u)*var(--hs));text-align:center;margin-bottom:calc(46*var(--u));grid-row:1}
+.s4 ul{list-style:none;padding:calc(26*var(--u)) calc(46*var(--u));grid-row:2}
+.s4 .a{background:var(--dark)}
+.s4 .a li{color:#d8d2c7;border-bottom:1px solid #4a443c}
+.s4 .b{background:#fff}
+.s4 .b li{color:#4a4540;border-bottom:1px solid var(--line)}
+.s4 li{font-size:calc(24.5*var(--u));padding:calc(17.5*var(--u)) 0}
+.s4 li:last-child{border:0}
+/* 5 */
+.s5 .in{grid-template-columns:1fr calc(536*var(--u));align-items:start}
+.s5 .col{align-self:stretch;padding:0 calc(184*var(--u)) 0 calc(99*var(--u))}
+.s5 .ph{margin:calc(81*var(--u)) calc(65*var(--u)) 0 0;height:calc(655*var(--u));border-radius:calc(30*var(--u))}
+.s5 .body p+p{margin-top:calc(38*var(--u))}
+/* 6 elite */
+.s6 .in{grid-template-columns:50% 50%}
+.s6 .col{padding:calc(130*var(--u)) calc(60*var(--u)) 0 calc(63*var(--u));justify-content:flex-start}
+.s6 .h2{line-height:1.3;max-width:calc(500*var(--u))}
+.stats{display:grid;grid-template-columns:repeat(3,calc(215*var(--u)));gap:calc(58*var(--u)) 0;margin:calc(70*var(--u)) 0 0 0}
+.stat{text-align:center}
+.stat b{display:block;font-family:'Archivo';font-weight:400;font-size:calc(34*var(--u));color:var(--ink)}
+.stat span{text-wrap:balance;display:block;font-size:calc(20.5*var(--u));line-height:1.4;margin:calc(14*var(--u)) auto 0;max-width:calc(195*var(--u));color:var(--grey)}
+.dark{background:var(--dark);color:#d6d0c5}
+.s6 .dk{margin:calc(44*var(--u)) calc(52*var(--u)) calc(44*var(--u)) 0;border-radius:calc(30*var(--u))}
+.s6 .dk{display:flex;flex-direction:column;align-items:center;justify-content:flex-start;padding:calc(30*var(--u)) calc(70*var(--u)) calc(40*var(--u));text-align:left}
+.s6 .circ{width:calc(180*var(--u));height:calc(180*var(--u));border-radius:50%;margin-bottom:calc(28*var(--u));flex:none}
+.s6 .qt{font-family:'Playfair Display';font-size:calc(38*var(--u)*var(--hs));color:#fff;text-align:center;margin-bottom:calc(26*var(--u))}
+.s6 .dk p{color:#fff;font-size:calc(19*var(--u));line-height:1.5;margin-bottom:calc(20*var(--u))}
+.s6 .by{letter-spacing:.2em;font-weight:600;font-size:calc(17*var(--u));color:var(--gold);text-transform:uppercase;margin-top:auto;padding-top:calc(6*var(--u));align-self:center}
+/* 7 */
+.s7 .in{padding:calc(60*var(--u)) calc(88*var(--u)) calc(60*var(--u));grid-template-rows:auto 1fr}
+.s7 .h2{text-align:center;margin-bottom:calc(58*var(--u))}
+.s7 .h2 span{position:relative;display:inline-block}
+.s7 .h2 span::after{content:'';position:absolute;right:calc(-45*var(--u));bottom:calc(-26*var(--u));width:calc(220*var(--u));height:calc(14*var(--u));background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 220 14'%3E%3Cpath d='M2 10 C60 3 130 3 218 6' fill='none' stroke='%23b8892a' stroke-width='3' stroke-linecap='round'/%3E%3Cpath d='M60 12 C110 8 160 8 200 9' fill='none' stroke='%23b8892a' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E") no-repeat center/100% 100%}
+.s7 .row{display:grid;grid-template-columns:calc(508*var(--u)) calc(705*var(--u));gap:calc(51*var(--u));justify-content:center;align-items:start}
+/* tables */
+.card{background:#fff;border:1px solid var(--line);border-radius:calc(18*var(--u));overflow:hidden;box-shadow:0 calc(4*var(--u)) calc(18*var(--u)) rgba(80,60,20,.06);margin-bottom:calc(16*var(--u))}
+.card .ch{display:flex;align-items:center;gap:calc(10*var(--u));padding:calc(16*var(--u)) calc(22*var(--u));font-weight:600;font-size:calc(19*var(--u));color:#6b6762;border-bottom:1px solid var(--line)}
+.card .ch img{width:calc(24*var(--u));height:calc(24*var(--u))}
+.card table{width:100%;border-collapse:collapse;font-size:calc(19.6*var(--u))}
+.card th{font-weight:400;color:#7a756e;text-align:right;white-space:nowrap;padding:calc(13*var(--u)) calc(22*var(--u))}
+.card td{text-align:right;padding:calc(12*var(--u)) calc(22*var(--u));color:var(--ink);font-variant-numeric:tabular-nums;border-top:1px solid #f1eadc}
+.card th:first-child,.card td:first-child{text-align:left}
+.card td:first-child{color:var(--blue)}
+.card tr:nth-child(even) td{background:#faf8f3}
+.card tr.tot td{background:#f3f1ec;font-weight:700;color:var(--ink)}
+.card .num{border-bottom:1px dotted #aaa}
+.tables.big .card table{font-size:calc(15*var(--u))}.tables.big .card th,.tables.big .card td{padding:calc(12*var(--u)) calc(18*var(--u));white-space:nowrap}.tables.big .card .ch{font-size:calc(16*var(--u))}
+/* 9-13 */
+.cs .in{grid-template-columns:calc(500*var(--u)) calc(673*var(--u));justify-content:space-between;padding:calc(61*var(--u)) calc(77*var(--u)) calc(50*var(--u)) calc(86*var(--u));align-content:start;column-gap:0;align-items:center}
+.cs .top{display:flex;align-items:center;gap:calc(20*var(--u));justify-content:space-between;grid-column:1 / 3;align-self:end;margin-bottom:calc(91*var(--u))}
+.cs .who{display:flex;align-items:center;gap:calc(22*var(--u))}
+.cs .who img{width:calc(96*var(--u));height:calc(96*var(--u));border-radius:50%;object-fit:cover}
+.cs .who h2{font-size:calc(40*var(--u)*var(--hs))}
+.cs .who small{display:block;font-size:calc(18*var(--u));margin-top:calc(6*var(--u))}
+.cs .big{text-align:right;font-family:'Archivo';font-size:calc(60*var(--u));color:var(--gold);line-height:1}
+.cs .big small{display:block;font-size:calc(11*var(--u));letter-spacing:.2em;color:var(--grey);margin-top:calc(6*var(--u))}
+.qc{background:var(--sand);border-radius:calc(18*var(--u));padding:calc(28*var(--u)) calc(30*var(--u));margin-top:calc(50*var(--u))}
+.qc .st{color:#f5b50a;font-size:calc(20*var(--u));letter-spacing:.1em}
+.qc .q{font-family:'Playfair Display';font-size:calc(25*var(--u));line-height:1.35;color:var(--ink);margin:calc(14*var(--u)) 0 calc(22*var(--u))}
+.qc .p{display:flex;align-items:center;gap:calc(16*var(--u))}
+.qc .p img{width:calc(48*var(--u));height:calc(48*var(--u));border-radius:50%;object-fit:cover}
+.qc .p b{font-weight:500;color:var(--ink);font-size:calc(18*var(--u));display:block}
+.qc .p span{font-size:calc(13*var(--u));letter-spacing:.15em;text-transform:uppercase}
+.cs .tbl{grid-row:2;grid-column:2;align-self:start;margin-top:calc(-64*var(--u));justify-self:end;width:var(--tw,calc(673*var(--u)))}
+.cs.one .tbl{margin-top:calc(66*var(--u))}
+.cs .lft{grid-row:2;grid-column:1;align-self:start}
+/* dividers */
+.slide.div,.div .in{min-height:calc(100cqw*9/16*.75)}
+.div .in{background:var(--dark);place-items:center}
+.div h2{color:#fff;font-size:calc(46*var(--u)*var(--hs))}
+/* 15-17 */
+.sv .in{grid-template-columns:1fr 1fr;align-items:center}
+.sv .h2{font-size:calc(42*var(--u)*var(--hs));margin-bottom:calc(20*var(--u))}
+.sv .art{display:flex;align-items:center;justify-content:flex-start;height:100%}
+.sv .art img{max-height:100%;width:var(--aw,auto);max-width:none;object-fit:contain;border-radius:calc(26*var(--u))}
+.sv .art{padding:0}
+.sv .body{max-width:calc(490*var(--u));font-size:calc(27.5*var(--u))}
+.sv .ticks li{font-size:calc(27*var(--u));margin-bottom:calc(20*var(--u))}
+.sv .ticks li::before{border-color:#3a3530}
+.sv .h2{font-size:calc(40*var(--u)*var(--hs))}
+.n15 .in{grid-template-columns:calc(599*var(--u)) 1fr}.n15 .col{padding:0 0 0 calc(81*var(--u))}.n15{--aw:calc(652*var(--u))}
+.n16 .in{grid-template-columns:calc(840*var(--u)) 1fr}.n16 .art{padding-left:calc(68*var(--u))}.n16 .col{padding:0 0 0 calc(35*var(--u))}.n16{--aw:calc(724*var(--u))}
+.n17 .in{grid-template-columns:calc(599*var(--u)) 1fr}.n17 .col{padding:0 0 0 calc(81*var(--u))}.n17 .art{padding-left:calc(63*var(--u))}.n17{--aw:calc(720*var(--u))}
+
+.sv .ticks li{margin-bottom:calc(14*var(--u))}
+/* 18 */
+.s18 .in{grid-template-columns:40% 60%}
+.s18 .col{padding:0 calc(80*var(--u)) 0 calc(96*var(--u))}
+.s18 .h2{font-size:calc(35*var(--u)*var(--hs));margin-bottom:calc(30*var(--u))}
+.s18 .body{font-size:calc(25*var(--u))}
+.s18 .ticks li{font-size:calc(25.5*var(--u))}
+.s18 h4{font-family:'Playfair Display';font-weight:400;font-size:calc(26*var(--u));font-style:italic;font-family:'Archivo',sans-serif;color:var(--grey);margin:calc(30*var(--u)) 0 calc(14*var(--u))}
+.collage{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:0;height:100%}
+.collage div{background-size:cover;background-position:center}
+/* testimonials */
+.tm .in{padding:calc(54*var(--u)) calc(54*var(--u)) 0;grid-template-columns:1fr 1fr;gap:calc(27*var(--u)) calc(29*var(--u));align-content:start;grid-auto-rows:calc(216*var(--u))}
+.tm .c{display:grid;grid-template-columns:calc(158*var(--u)) 1fr;gap:calc(26*var(--u));align-items:center;background:#fff;border-radius:calc(26*var(--u));padding:0 calc(28*var(--u)) 0 calc(30*var(--u));box-shadow:0 calc(2*var(--u)) calc(12*var(--u)) rgba(80,60,20,.05)}
+.tm .c img{width:calc(158*var(--u));height:calc(158*var(--u));border-radius:50%;object-fit:cover}
+.tm .c .st{display:inline-block;color:#e0a31a;font-size:calc(14*var(--u));letter-spacing:.08em;margin-right:calc(14*var(--u))}
+.tm .c b{display:inline-block;font-size:calc(15*var(--u));letter-spacing:.1em;text-transform:uppercase;color:var(--ink);font-weight:700;margin:0 0 calc(10*var(--u))}
+.tm .c p{font-size:calc(23*var(--u));font-style:italic;line-height:1.42;color:#6b6762}
+/* 21 22 */
+.g .in{grid-template-columns:64.5% 35.5%}
+.g .col{padding:0 calc(120*var(--u)) 0 calc(126*var(--u))}
+.g.r .in{grid-template-columns:35% 65%}
+.g.r .col{padding:0 calc(158*var(--u)) 0 calc(148*var(--u))}
+.g .body{font-size:calc(23.5*var(--u))}
+.g .body p+p{margin-top:calc(38*var(--u))}
+.g .ph{background-position:center top}
+.g .h2{font-size:calc(36*var(--u)*var(--hs))}
+.g .body strong{color:var(--ink)}
+.g .h2{margin-bottom:calc(26*var(--u))}
+/* 23 pricing */
+.s23 .in{background:#fff;grid-template-columns:calc(410*var(--u)) calc(454*var(--u)) calc(414*var(--u));justify-content:center;padding:calc(20*var(--u)) 0 0;align-items:center;gap:0}
+.pc{padding:calc(84*var(--u)) calc(40*var(--u)) 0;background:#f6f0ea;position:relative;display:flex;flex-direction:column;height:calc(562*var(--u))}
+.pc.mid{background:var(--dark);height:calc(619*var(--u));padding-top:calc(112*var(--u));color:#d8d2c7}
+.pc.mid .tag{position:absolute;top:0;right:0;background:var(--gold);color:#fff;font-size:calc(14*var(--u));padding:calc(7*var(--u)) calc(16*var(--u))}
+.pc .l{letter-spacing:.2em;font-size:calc(14*var(--u));color:var(--gold);margin-bottom:calc(20*var(--u));text-transform:uppercase}
+.pc .pr{font-family:'Archivo';font-size:calc(48*var(--u));color:var(--ink);font-weight:500}
+.pc.mid .pr{color:#fff}
+.pc .pr small{font-size:calc(24*var(--u));font-weight:400}
+.pc .n{font-size:calc(14*var(--u));margin:calc(10*var(--u)) 0 calc(22*var(--u));padding-bottom:calc(22*var(--u));border-bottom:1px solid #e6dcd0}
+.pc.mid .n{color:#fff;font-weight:500;border-color:#4a443c}
+.pc.mid .pr small{color:var(--gold)}
+.pc p{font-size:calc(15.5*var(--u));line-height:1.55;margin-bottom:calc(26*var(--u));min-height:calc(15.5*1.55*4*var(--u))}
+.pc ul{margin-top:0;padding-bottom:calc(36*var(--u))}
+.pc li{list-style:none;position:relative;padding-left:calc(34*var(--u));font-size:calc(15*var(--u));margin-bottom:calc(17*var(--u));color:var(--ink)}
+.pc.mid li{color:#e9e3d8}
+.pc li::before{content:"";position:absolute;left:calc(4*var(--u));top:calc(1*var(--u));width:calc(6*var(--u));height:calc(11*var(--u));border:solid currentColor;border-width:0 calc(2*var(--u)) calc(2*var(--u)) 0;transform:rotate(40deg)}
+.pc.mid li::before{color:var(--gold)}
+/* 24 */
+.s24 .in{grid-template-columns:35% 65%}
+.s24 .col{justify-content:flex-start;padding:calc(96*var(--u)) calc(90*var(--u)) 0 calc(133*var(--u))}
+.s24 .h2{font-size:calc(37*var(--u)*var(--hs));margin-bottom:calc(22*var(--u))}
+.two{display:grid;grid-template-columns:calc(355*var(--u)) 1fr;gap:0;margin-top:calc(60*var(--u))}
+.two h5{font-size:calc(16.5*var(--u));letter-spacing:.18em;color:var(--gold);font-weight:600;margin-bottom:calc(8*var(--u))}
+.two .ticks{margin-top:calc(44*var(--u))}
+.two .ticks li{font-size:calc(23.5*var(--u));margin-bottom:calc(17*var(--u))}
+.s24 .body{font-size:calc(24*var(--u))}
+/* 25 */
+.s25 .in{padding:calc(94*var(--u)) 0 0;align-content:start;text-align:center;grid-template-columns:repeat(4,calc(335*var(--u)));justify-content:center;gap:0}
+.s25 .in::before{content:'';position:absolute;left:calc(214*var(--u));right:calc(214*var(--u));top:calc(436*var(--u));border-top:calc(3*var(--u)) dotted #d9e0e8}
+.s25 .h2{grid-column:1/-1;font-size:calc(42*var(--u)*var(--hs));margin-bottom:calc(26*var(--u))}
+.s25 .intro{grid-column:1/-1;max-width:calc(820*var(--u));margin:0 auto calc(90*var(--u));font-size:calc(21*var(--u));line-height:1.55}
+.s25 .it img{position:relative;width:calc(171*var(--u));height:calc(171*var(--u));border-radius:50%;object-fit:cover;margin:0 auto calc(34*var(--u))}
+.s25 .it h3{font-size:calc(26*var(--u));font-family:'Archivo';font-weight:500;letter-spacing:0;color:var(--ink);margin-bottom:calc(26*var(--u))}
+.s25 .it p{font-size:calc(19*var(--u));line-height:1.5;max-width:calc(295*var(--u));margin:0 auto}
+/* 26 */
+.s26 .in{grid-template-columns:62% 38%;background:linear-gradient(90deg,var(--cream) 0 78.5%,#e6ddd0 78.5%)}
+.s26 .col{padding:0 calc(60*var(--u)) calc(46*var(--u)) calc(131*var(--u))}
+.s26 .h1{font-weight:400;font-size:calc(89*var(--u)*var(--hs));margin-bottom:calc(36*var(--u));line-height:1.08}
+.s26 .fr{position:absolute;left:calc(900*var(--u));top:calc(68*var(--u));width:calc(459*var(--u));height:calc(674*var(--u));background:#fff;padding:calc(10*var(--u))}
+.s26 .fr div{width:100%;height:100%;background-size:cover;background-position:center}
+.s26 .logo img{height:calc(40*var(--u))}
+/* ============ MOBILE (portrait phones): stack every slide ============ */
+@media (max-width:1099px){
+ .slide{min-height:0;--u:min(calc(100cqw/760),1.05px);--hs:.8;margin-bottom:0}
+ .slide>.in{min-height:0;display:flex;flex-direction:column;padding:0;gap:0}
+ .col,.s7 .row,.cs .lft,.cs .tbl,.s23 .pc{max-width:calc(900*var(--u))}
+ .col{margin-left:auto!important;margin-right:auto!important;width:100%}
+ .s4 .in,.s7 .in,.cs .in,.tm .in,.s25 .in,.s23 .in{align-items:stretch}
+ .s4 .in>*,.cs .in>*{width:100%;max-width:calc(900*var(--u));margin-left:auto;margin-right:auto}
+ .ph{aspect-ratio:16/10}
+}
+@media (max-width:1099px){
+ .slide .ph,.slide .frame{min-height:0}
+ .ph{aspect-ratio:4/3;width:100%}
+ .col{padding:calc(54*var(--u)) calc(44*var(--u))!important;margin:0!important}
+ .body,.ticks li,.sq li{font-size:calc(24*var(--u))}
+ .kick{font-size:calc(17*var(--u))}
+ .s1 .in{background:var(--cream)}
+ .s1 .frame{position:relative;left:auto;top:auto;width:calc(440*var(--u));height:calc(520*var(--u));margin:calc(40*var(--u)) auto 0}
+ .s1 .col{order:2}
+ .s2 .ph,.s5 .ph{margin:0 calc(44*var(--u)) calc(54*var(--u));width:auto;aspect-ratio:4/5}
+ .s2 .ph{order:3}
+ .s2 .logos{width:100%}
+ .s3 .ph{order:0}
+ .s4 .in{display:block;padding:calc(44*var(--u))}
+ .s4 .hd{margin:calc(24*var(--u)) 0 calc(14*var(--u))}
+ .s4 li{font-size:calc(23*var(--u))}
+ .s5 .ph{order:3}
+ .stats{gap:calc(36*var(--u)) calc(16*var(--u));grid-template-columns:repeat(2,1fr)}
+ .stat b{font-size:calc(46*var(--u))}.stat span{font-size:calc(17*var(--u))}
+ .s6 .dk{padding:calc(54*var(--u)) calc(44*var(--u))}
+ .s6 .qt{font-size:calc(40*var(--u))}
+ .s6 .dk p{font-size:calc(22*var(--u))}
+ .s6 .circ{width:calc(200*var(--u));height:calc(200*var(--u))}
+ .s7 .in{padding:calc(44*var(--u))}
+ .s7 .row{display:block}
+ .s7 .row>img{width:100%;margin-top:calc(20*var(--u))}
+ .card .ch{font-size:calc(24*var(--u))}
+ .card table,.tables.big .card table{font-size:calc(20*var(--u))!important}
+ .tables.big .card td,.tables.big .card th{white-space:normal!important;padding:calc(14*var(--u)) calc(16*var(--u))!important}
+ .tables.big .card .ch{font-size:calc(24*var(--u))!important}
+ .cs .in{display:flex;padding:calc(44*var(--u))}
+ .cs .top{flex-direction:column;align-items:flex-start;gap:calc(18*var(--u))}
+ .cs .big{text-align:left;font-size:calc(70*var(--u))}
+ .cs .big small{font-size:calc(15*var(--u))}
+ .cs .who img{width:calc(120*var(--u));height:calc(120*var(--u))}
+ .cs .who h2{font-size:calc(42*var(--u))}.cs .who small{font-size:calc(19*var(--u))}
+ .cs .lft,.cs .tbl{width:100%}
+ .cs .tbl{margin-top:calc(34*var(--u))}
+ .qc .q{font-size:calc(30*var(--u))}.qc .p b{font-size:calc(22*var(--u))}.qc .p span{font-size:calc(15*var(--u))}
+ .qc .p img{width:calc(70*var(--u));height:calc(70*var(--u))}
+ .div .in{min-height:calc(420*var(--u));justify-content:center;padding:0 calc(44*var(--u));text-align:center}
+ .div h2{font-size:calc(60*var(--u))}
+ .sv .art{padding:calc(24*var(--u)) calc(44*var(--u)) calc(54*var(--u));height:auto}
+ .sv .art img{max-height:none;width:100%}
+ .sv .h2,.s18 .h2,.s24 .h2{font-size:calc(52*var(--u))}
+ .sv .ticks li{font-size:calc(24*var(--u))}
+ .s18 .collage{height:auto;aspect-ratio:1}
+ .s18 .body{font-size:calc(25.5*var(--u))}.s18 h4{font-size:calc(32*var(--u))}
+ .tm .in{display:flex;padding:calc(34*var(--u));gap:calc(18*var(--u))}
+ .tm .c{height:auto;grid-template-columns:calc(120*var(--u)) 1fr;padding:calc(26*var(--u))}
+ .tm .c img{width:calc(120*var(--u));height:calc(120*var(--u))}
+ .tm .c p{font-size:calc(22*var(--u))}.tm .c b{font-size:calc(15*var(--u))}.tm .c .st{font-size:calc(20*var(--u))}
+ .g .body{font-size:calc(24*var(--u))}
+ .g .in{display:flex}
+ .g.r .ph,.g .ph{aspect-ratio:4/5}
+ .s23 .in{display:flex;padding:calc(44*var(--u));gap:calc(20*var(--u))}
+ .pc{padding:calc(44*var(--u)) calc(40*var(--u))!important;margin:0!important}
+ .pc .l{font-size:calc(17*var(--u))}.pc .pr{font-size:calc(60*var(--u))}.pc .pr small{font-size:calc(26*var(--u))}
+ .pc .n{font-size:calc(17*var(--u))}.pc p,.pc li{font-size:calc(22*var(--u))}
+ .pc.mid .tag{font-size:calc(17*var(--u))}
+ .two{grid-template-columns:1fr;gap:calc(34*var(--u))}
+ .two h5{font-size:calc(18*var(--u))}.two .ticks li{font-size:calc(23*var(--u))}
+ .s24 .body{font-size:calc(25.5*var(--u))}
+ .s25 .in{display:block;padding:calc(64*var(--u)) calc(56*var(--u))}
+ .s25 .h2{font-size:calc(52*var(--u))}.s25 .intro{font-size:calc(23*var(--u))}
+ .s25 .it{margin-bottom:calc(50*var(--u))}
+ .s25 .it img{width:calc(190*var(--u));height:calc(190*var(--u))}
+ .s25 .it{padding:0 calc(30*var(--u))}
+ .s25 .it h3{font-size:calc(34*var(--u))}.s25 .it p{font-size:calc(22*var(--u))}
+ .s26 .in{background:var(--cream)}
+ .s26 .h1{font-size:calc(70*var(--u))}
+ .s26 .fr{margin:0 calc(44*var(--u)) calc(54*var(--u));aspect-ratio:4/5}
+ .kick+.h1,.h1{font-size:calc(70*var(--u))}
+ .h2{font-size:calc(52*var(--u))}
+ .stat{min-width:0}
+}
+@media (max-width:760px){.slide{--u:calc(100cqw/560);--hs:.62}}
+@media (max-width:760px) and (orientation:portrait){.slide .col{min-width:0}}
+
+.logo img{mix-blend-mode:multiply}
+@media (max-width:1099px){
+ /* photos get breathing room + rounded corners instead of running edge to edge */
+ .slide .in>.ph,.s18 .collage,.s26 .fr{margin:calc(44*var(--u)) calc(44*var(--u)) 0!important;width:auto!important;border-radius:calc(20*var(--u));overflow:hidden}
+ .s2 .in>.ph{margin:0 calc(44*var(--u)) calc(54*var(--u))!important}
+ .s5 .in>.ph{margin:0 calc(44*var(--u)) calc(54*var(--u))!important;height:auto!important;width:auto!important}
+ .s26 .fr{margin:0 calc(44*var(--u)) calc(54*var(--u))!important}
+ .s6 .circ{margin-top:0}
+ .s6 .dk{order:2}
+ .g .in>.ph{margin-bottom:calc(44*var(--u))!important}
+ .s24 .in>.ph{margin-bottom:0!important}
+ .s3 .in>.ph{margin-bottom:0!important}
+ /* consistent headings + body copy even where a slide set its own size */
+ .col .h2,.col h2,.sv .h2{font-size:calc(48*var(--u)*var(--hs)/.62)!important;line-height:1.18}
+ .col .body,.col .body p{font-size:calc(24*var(--u))!important}
+ .col .body{line-height:1.55}
+ /* slide 4: heading, list, heading, list */
+ .s4 .in{display:flex;flex-direction:column}
+ .s4 .hd:nth-child(1){order:1}.s4 ul.a{order:2}.s4 .hd:nth-child(2){order:3}.s4 ul.b{order:4}
+ .s4 .hd{font-size:calc(40*var(--u))}
+ .sv .art img{width:100%!important}
+ .sv .art{padding:0 calc(44*var(--u)) calc(54*var(--u))!important}
+ .sv .col{padding:calc(54*var(--u)) calc(44*var(--u))!important}
+ .sv .body{max-width:none}
+ .s26 .fr{position:relative;left:auto;top:auto;width:auto;height:auto}
+ .pc,.pc.mid{height:auto!important;padding-bottom:calc(30*var(--u))}
+ .pc ul{margin-top:calc(10*var(--u))}
+ .s23 .in{padding:calc(44*var(--u))!important}
+ .stats{grid-template-columns:repeat(2,1fr);margin-left:0}
+ .s6 .col{padding:calc(54*var(--u)) calc(44*var(--u))!important}
+ .s24 .col,.s25 .in{padding-left:calc(44*var(--u));padding-right:calc(44*var(--u))}
+ .s25 .in::before{display:none}
+ .s25{--u:calc(100cqw/560)}
+ .s25 .in{grid-template-columns:none}
+ .two{grid-template-columns:1fr}
+ .s6 .dk{margin:0 calc(44*var(--u)) calc(54*var(--u));border-radius:calc(24*var(--u))}
+ .s1 .col{position:static}
+ .s1 .h1{font-size:calc(70*var(--u))}
+ .s1 .body{font-size:calc(24*var(--u))!important;max-width:none}
+ .s2 .pic{height:auto;width:calc(100% - 88*var(--u));margin:0 calc(44*var(--u)) calc(54*var(--u));border-radius:calc(20*var(--u))}
+ .s2 .in{display:flex}
+}
+
+/* case study dividers (desktop) */
+.cs{border-top:1px solid #e6dcd0}.cs.alt{background:#fdfbf7}
+.cs .who small i{font-style:normal}
+@media (max-width:1099px){
+ .slide+.slide{border-top:1px solid #e3d9ca}
+ .slide.div+.slide,.slide+.slide.div,.slide.s23+.slide{border-top:0}
+ .s1 .frame{width:calc(100% - 88*var(--u))!important;height:auto!important;aspect-ratio:16/10;margin:calc(40*var(--u)) calc(44*var(--u)) 0!important;padding:calc(8*var(--u))}
+ .s1 .frame .ph{background-position:center 30%}
+ .s3 .in>.ph{order:3!important;margin:0 calc(44*var(--u)) calc(54*var(--u))!important;width:auto!important}
+ .cs .lft{display:contents}
+ .cs .top{order:0}.cs .sq{order:1;width:100%}.cs .tbl{order:2}.cs .qc{order:3;width:100%;margin-top:calc(34*var(--u))}
+ .cs .who small span{display:block}.cs .who small i{display:none}
+ .cs .who h2{max-width:calc(380*var(--u))}
+ .sv .art{order:-1!important}
+ .sv .h2,.s18 .h2,.s24 .h2{font-size:calc(44*var(--u))!important}
+ .g.r .ph{display:none}
+}
+
+.stat{text-align:left}.stat span{margin-left:0;margin-right:0}
+.s1 .wide{display:none}
+.cs.duo .in{display:grid;grid-template-columns:1fr 1fr;gap:calc(70*var(--u));padding:calc(61*var(--u)) calc(77*var(--u)) calc(50*var(--u)) calc(86*var(--u));align-content:center;align-items:start}
+.duo .half{display:flex;flex-direction:column;min-width:0}
+.duo .top{grid-column:auto;margin-bottom:calc(26*var(--u));align-self:auto}
+.duo .who h2{font-size:calc(32*var(--u)*var(--hs))}
+.duo .big{font-size:calc(48*var(--u))}
+.cs .hl,.duo .hl{font-family:'Playfair Display',Georgia,serif;font-weight:500;font-size:calc(34*var(--u)*var(--hs));line-height:1.25;color:var(--ink);margin:0 0 calc(30*var(--u))}
+.duo .hl{font-size:calc(24*var(--u));margin-bottom:calc(22*var(--u))}
+.duo .card{margin-bottom:calc(12*var(--u))}
+.duo .card table{font-size:calc(15*var(--u))}.duo .card th,.duo .card td{padding:calc(9*var(--u)) calc(16*var(--u))}.duo .card .ch{padding:calc(11*var(--u)) calc(16*var(--u));font-size:calc(16*var(--u))}
+@media (min-width:1100px){
+ .s6 .dk{order:-1;margin:calc(44*var(--u)) 0 calc(44*var(--u)) calc(52*var(--u));justify-content:center}
+ .s6 .col{padding:calc(110*var(--u)) calc(60*var(--u)) 0 calc(70*var(--u))}
+ .s6 .by{margin-top:calc(34*var(--u))}
+}
+@media (max-width:1099px){
+ .s1 .frame{display:none!important}
+ .s1 .wide{display:block;order:-1;width:100%;aspect-ratio:1681/888;background-size:cover;background-position:center}
+ .s1 .h1{font-size:calc(48*var(--u))!important}
+ .s1 .col{padding-top:calc(44*var(--u))}
+ .s4 .hd{margin:calc(40*var(--u)) 0 calc(34*var(--u))!important}
+ .s4 li{font-size:calc(19*var(--u))!important}
+ .sv .art{padding:calc(54*var(--u)) calc(44*var(--u)) calc(10*var(--u))!important}
+ .slide.s18{border-top:0}
+ .cs .hl{order:1;width:100%}
+ .cs.duo .in{display:flex;flex-direction:column;gap:calc(70*var(--u))}
+ .cs .top{margin-bottom:calc(30*var(--u))}
+ .cs .hl{font-size:calc(40*var(--u)*var(--hs)*1.25)}
+ .duo .top{order:0}.duo .hl{order:0}
+ .duo .who h2{font-size:calc(40*var(--u))}
+ .duo .card table{font-size:calc(17*var(--u))!important}.duo .card th,.duo .card td{padding:calc(9*var(--u)) calc(10*var(--u))!important}.duo .card td+td,.duo .card th+th{white-space:nowrap}
+}
+
+.cs.alt{background:var(--cream)}
+.sn{display:none;white-space:nowrap}
+.card tr:not(.tot) td .fn{display:none}.card tr:not(.tot) td .sn{display:inline}
+.cs .hl,.duo .hl{font-family:'Archivo',Helvetica,Arial,sans-serif;font-weight:400;font-size:calc(25*var(--u)*var(--hs));line-height:1.45;color:var(--ink)}
+.s23{background:#fff}.s23 .in{background:transparent}
+@media (max-width:1099px){
+ .fn{display:none}.sn{display:inline}
+ .cs .card table{font-size:calc(18*var(--u))!important}.cs .card th,.cs .card td{padding-left:calc(12*var(--u))!important;padding-right:calc(12*var(--u))!important}
+ .cs .hl,.duo .hl{font-size:calc(30*var(--u))!important;margin-bottom:0!important}
+ .cs .tbl{margin-top:calc(26*var(--u))!important}
+ .cs.duo .in{padding:calc(44*var(--u))!important}
+ .cs .who img{flex:none}
+ .sv .col{padding-top:calc(30*var(--u))!important}
+ .sv .art{padding-bottom:0!important}
+}
+@media (max-width:1099px){.s7 .h2 span::after{right:calc(12*var(--u))}}
+
+/* ===== ALT: system + timeline slides (deck style) ===== */
+.sys .in,.tl .in{display:flex;flex-direction:column;align-items:center;justify-content:center;padding:calc(56*var(--u)) calc(60*var(--u)) calc(56*var(--u))}
+.sys h2,.tl h2{font-size:calc(46*var(--u)*var(--hs));text-align:center;margin-bottom:calc(40*var(--u))}
+.sys .mod{display:grid;grid-template-columns:calc(470*var(--u)) calc(380*var(--u)) calc(470*var(--u));grid-template-areas:"a w b" "c w d";gap:calc(32*var(--u)) calc(30*var(--u));align-items:center}
+.sys .sc.a{grid-area:a}.sys .sc.b{grid-area:b}.sys .sc.c{grid-area:c}.sys .sc.d{grid-area:d}
+.sys .wh{grid-area:w}.sys .wh text{font-size:19px}.sys .wh text.hb{font-size:31px}.sys .wh svg{display:block;width:100%;height:auto;font-family:'Archivo',sans-serif}
+.sc{background:#fff;border:1px solid var(--line);border-top:calc(5*var(--u)) solid var(--a);border-radius:calc(22*var(--u));box-shadow:0 calc(4*var(--u)) calc(18*var(--u)) rgba(80,60,20,.06);padding:calc(22*var(--u)) calc(28*var(--u)) calc(26*var(--u))}
+.lgs{display:flex;gap:calc(8*var(--u));margin-bottom:calc(14*var(--u))}
+.lg{width:calc(40*var(--u));height:calc(40*var(--u));border-radius:50%;background:#fff;box-shadow:0 calc(2*var(--u)) calc(10*var(--u)) rgba(80,60,20,.16);display:grid;place-items:center}
+.lg svg{width:calc(22*var(--u));height:calc(22*var(--u))}
+.sc h3{font-size:calc(30*var(--u));line-height:1.2;margin-bottom:calc(10*var(--u))}
+.sc p{font-size:calc(17*var(--u));line-height:1.4;color:var(--grey);margin-bottom:calc(16*var(--u));white-space:nowrap}
+.chs{display:flex;gap:calc(6*var(--u));flex-wrap:nowrap}
+.ch2{background:color-mix(in srgb,var(--a) 14%,#fff);color:var(--ink);border-radius:calc(30*var(--u));padding:calc(6*var(--u)) calc(11*var(--u));font-size:calc(14*var(--u));font-weight:600;white-space:nowrap}
+.tl .tgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:calc(16*var(--u)) calc(26*var(--u));width:100%}
+.tc{display:flex;flex-direction:column;gap:calc(14*var(--u))}
+.tcard{background:#fff;border:1px solid var(--line);border-radius:calc(18*var(--u));box-shadow:0 calc(4*var(--u)) calc(18*var(--u)) rgba(80,60,20,.06);padding:calc(20*var(--u)) calc(20*var(--u)) calc(22*var(--u));flex:1}
+.tp{display:inline-block;background:var(--dark);color:#fff;border-radius:calc(5*var(--u));padding:calc(3*var(--u)) calc(11*var(--u));font-size:calc(13.5*var(--u));font-weight:600;margin-bottom:calc(10*var(--u))}
+.tcard h3{font-size:calc(28*var(--u));line-height:1.2;margin-bottom:calc(8*var(--u))}
+.tcard p{font-size:calc(14.5*var(--u));line-height:1.45;color:var(--grey);margin-bottom:calc(12*var(--u))}
+.tcard ul,.tscale ul{list-style:none}
+.tcard li,.tscale li{position:relative;padding-left:calc(24*var(--u));font-size:calc(15.5*var(--u));color:var(--ink);margin-bottom:calc(7*var(--u));white-space:nowrap}
+.tcard li::before,.tscale li::before{content:"";position:absolute;left:calc(3*var(--u));top:calc(3*var(--u));width:calc(6*var(--u));height:calc(11*var(--u));border:solid #3a3530;border-width:0 calc(2.2*var(--u)) calc(2.2*var(--u)) 0;transform:rotate(40deg)}
+.tg{position:relative;background:#fff;border:1px solid var(--line);border-radius:calc(14*var(--u));padding:calc(14*var(--u)) calc(16*var(--u));font-size:calc(15*var(--u));line-height:1.4;color:var(--ink);text-align:center;min-height:calc(66*var(--u));display:flex;align-items:center;justify-content:center}
+.tg b{color:var(--gold);font-weight:700}
+.ta{position:absolute;left:100%;top:50%;width:calc(26*var(--u));height:calc(20*var(--u));transform:translateY(-50%);color:var(--gold);display:grid;place-items:center}
+.ta svg{width:calc(18*var(--u));height:calc(18*var(--u))}
+.ta.dn{left:50%;top:100%;transform:translate(-50%,0) rotate(90deg);margin-top:calc(2*var(--u))}
+.tscale{width:100%;margin-top:calc(26*var(--u));background:transparent;border:calc(2*var(--u)) dashed #cdbfa5;border-radius:calc(18*var(--u));padding:calc(18*var(--u)) calc(28*var(--u));display:grid;grid-template-columns:.7fr 1.2fr 1fr;gap:calc(32*var(--u));align-items:center}
+.tscale h3{font-size:calc(28*var(--u))}
+.tscale p{font-size:calc(14.5*var(--u));line-height:1.45;color:var(--grey)}
+.tscale li{margin-bottom:calc(5*var(--u))}
+@media (max-width:1099px){
+ .sys .in,.tl .in{padding:calc(44*var(--u))}
+ .sys .mod{display:flex;flex-direction:column;gap:calc(20*var(--u));width:100%}
+ .sys .wh{order:-1;width:calc(520*var(--u));align-self:center}
+ .sc p{white-space:normal;font-size:calc(22*var(--u))}.sc h3{font-size:calc(36*var(--u))}
+ .chs{flex-wrap:wrap}.ch2{font-size:calc(19*var(--u))}
+ .tl .tgrid{display:flex;flex-direction:column;gap:calc(24*var(--u))}
+ .tcard p{font-size:calc(21*var(--u))}.tcard li,.tscale li{font-size:calc(22*var(--u));white-space:normal}.tcard h3,.tscale h3{font-size:calc(36*var(--u))}
+ .tg{font-size:calc(21*var(--u))}.ta{display:none}
+ .tscale{display:block}.tscale p{font-size:calc(21*var(--u));margin:calc(10*var(--u)) 0 calc(14*var(--u))}
+}
+</style>
+</head>
+<body>
+
+<!-- 1 -->
+<section class="slide s1"><div class="in">
+  <div class="wide" style="background-image:url(img/elite-team-wide.jpg)"></div>
+  <div class="frame"><div class="ph" style="background-image:url(img/elite-team.png)"></div></div>
+  <div class="col">
+    <div class="logo"><img src="img/mm-logo.png" alt="Mastered Marketing"></div>
+    <h1 class="h1">Unlock your clinic’s true potential with marketing that actually works.</h1>
+    <p class="body" style="margin-top:calc(34*var(--u))">Profitable results, amazing service and great value with no lock in contracts - the way it should be.</p>
+  </div>
+</div></section>
+
+<!-- 2 -->
+<section class="slide s2"><div class="in">
+  <div class="col">
+    <div class="kick">Celebrating 10 years</div>
+    <h2 class="h2" style="font-size:calc(42*var(--u)*var(--hs));margin-bottom:calc(24*var(--u))">About Mastered Marketing</h2>
+    <div class="body" style="font-size:calc(23*var(--u))"><p>Established in 2016, we’re a Brisbane-based marketing agency passionate about helping small businesses unlock their potential. We’ve grown over 100 local companies and are also one of the only agencies in Australia that is a Certified B Corporation.</p><p>If you want to reach that next level with a team that has a proven track record, genuinely cares about you and will do all they can to help you grow, you’re in the right place!</p></div>
+    <img class="logos" src="img/media-logos.png" alt="As seen in 7 News, 4BC, Sky News, Foundr, State Library of Queensland, Business Brain Food, REIQ, Ticker News, Savvy SME, Domain, Brisbane News, Google for Work, Australian Business Journal">
+  </div>
+  <img class="pic" src="img/team-park.png" alt="David Pocock, Ruby and Mitch from Mastered Marketing">
+</div></section>
+
+<!-- 3 -->
+<section class="slide s3"><div class="in">
+  <div class="ph" style="background-image:url(img/knee.png);background-position:left center"></div>
+  <div class="col">
+    <div class="kick">What we do</div>
+    <h2 class="h2">We help allied health clinics create a <span class="gold-i">consistent flow</span> of new patients with Google and social media.</h2>
+    <div class="body"><p>Every day, clinics spend their hard-earned money on marketing that doesn't work, or agencies that underdeliver. We refuse to let this happen to our clients.</p><p>Anyone can set up a website or run an ad, but few can make it profitable and sustainable. That takes a proven system and real expertise... which is where we come in!</p></div>
+  </div>
+</div></section>
+
+<!-- 4 -->
+<section class="slide s4"><div class="in">
+  <div class="hd">We get you from here...</div><div class="hd">To over here!</div>
+  <ul class="a"><li>Unpredictable patient flow.</li><li>Losing patients to competitors.</li><li>Constantly on the hamster wheel.</li><li>Lots of empty space in your calendar.</li><li>Stuck on the tools / in the business.</li><li>Worrying if staff will leave.</li><li>Being burned by marketing agencies.</li></ul>
+  <ul class="b"><li>New patients every single week.</li><li>The go-to clinic in your local area.</li><li>Cash flow stability and consistency.</li><li>Calendar is full of great patients.</li><li>Time to focus on growth (or a holiday!)</li><li>Keep staff happy and attract top talent.</li><li>Marketing is profitable and fun!</li></ul>
+</div></section>
+
+<!-- 5 -->
+<section class="slide s5"><div class="in">
+  <div class="col">
+    <div class="kick">Our approach</div>
+    <h2 class="h2" style="font-size:calc(41*var(--u)*var(--hs));margin-bottom:calc(26*var(--u))">No crazy discounts needed.</h2>
+    <div class="body" style="font-size:calc(25*var(--u))"><p>Heavy discounts are common in the health world, like $29 treatments or free assessments.</p><p>However, these often attract flaky leads that either don't show, or don't come back after they cashed in their coupon. Plus, they can sometimes damage your brand.</p><p>Instead of cheap promos, we use social proof and well-crafted messaging to attract your ideal patients who are happy to pay for your expertise. And it works!</p></div>
+  </div>
+  <div class="ph" style="background-image:url(img/trainer-kettle.png)"></div>
+</div></section>
+
+<!-- 6 -->
+<section class="slide s6"><div class="in">
+  <div class="col">
+    <div class="kick">Case studies</div>
+    <h2 class="h2" style="font-size:calc(35*var(--u)*var(--hs))">Elite Health grew from one clinic to three, getting 2600+ bookings for an average of <span style="white-space:nowrap">$54.</span></h2>
+    <div class="stats">
+      <div class="stat"><b>150+</b><span>New patients per month</span></div>
+      <div class="stat"><b>$54</b><span>Avg. cost per booking</span></div>
+      <div class="stat"><b>2600+</b><span>Total bookings generated</span></div>
+      <div class="stat"><b>80</b><span>Keywords on page 1 of Google</span></div>
+      <div class="stat"><b>4.8x</b><span>Organic traffic since Aug 2024</span></div>
+      <div class="stat"><b>70%</b><span>Of patients come from digital</span></div>
+    </div>
+  </div>
+  <div class="dk dark">
+    <div class="circ ph" style="background-image:url(img/creagh.png);background-size:116%;aspect-ratio:1"></div>
+    <div class="qt">“An absolute dream”</div>
+    <p>Working with Mastered Marketing is an absolute dream. I’ve worked with other agencies before and the difference is night and day. The results are fantastic, the service is amazing and anything I need gets done quickly without any errors which makes everything so easy.</p>
+    <p>Their expertise with advertising, branding and SEO has been incredibly valuable and has cut through all the noise I’ve heard over the years. I recommend them to anyone!</p>
+    <div class="by">Creagh Court | Owner</div>
+  </div>
+</div></section>
+
+<!-- 7 -->
+<section class="slide s7"><div class="in">
+  <h2 class="h2"><span>These aren’t leads... these are bookings!</span></h2>
+  <div class="row">
+    <div class="tables big" id="elite-tables"></div>
+    <img src="img/texts.png" alt="Text messages from Creagh at Elite Health: 14 new patients in a day, 28 new patients across 4 days, 21 booked for next week" style="width:100%">
+  </div>
+</div></section>
+
+<!-- 8 -->
+<section class="slide div"><div class="in"><h2 class="pf">That’s just one example...</h2></div></section>
+
+<!-- 9-13 client slides, filled from data/case-studies.json -->
+<section class="slide cs" data-client="gladesville"></section>
+<section class="slide cs" data-client="heidelberg"></section>
+<section class="slide cs" data-client="village"></section>
+<section class="slide cs" data-client="summit"></section>
+<section class="slide cs" data-client="aplus"></section>
+<section class="slide cs duo"></section>
+
+<!-- 14 -->
+<section class="slide div"><div class="in"><h2 class="pf">Here’s how it works!</h2></div></section>
+
+<!-- NEW: system -->
+<section class="slide sys"><div class="in">
+  <h2 class="pf">The Clinic Growth System</h2>
+  <div class="mod"><div class="sc a" style="--a:#B85C34"><div class="lgs"><span class="lg"><svg viewBox="0 0 24 24"><g fill="none" stroke-width="3.6"><path d="M17.66 6.34A8 8 0 0 0 4.48 9.26" stroke="#EA4335"/><path d="M4.48 9.26A8 8 0 0 0 6.34 17.66" stroke="#FBBC04"/><path d="M6.34 17.66A8 8 0 0 0 17.66 17.66" stroke="#34A853"/><path d="M17.66 17.66A8 8 0 0 0 20 12H12" stroke="#4285F4"/></g></svg></span><span class="lg"><svg viewBox="0 0 24 24"><path d="M11.5 4.5 19 19" stroke="#4285F4" stroke-width="5.2" stroke-linecap="round" fill="none"/><path d="M12.5 4.5 6 15.5" stroke="#FBBC04" stroke-width="5.2" stroke-linecap="round" fill="none"/><circle cx="5" cy="19.5" r="3" fill="#34A853"/></svg></span><span class="lg"><svg viewBox="0 0 24 24"><rect x="1.5" y="4.5" width="21" height="15" rx="4.5" fill="#FF0000"/><path d="M10 9v6l5.2-3z" fill="#fff"/></svg></span></div><h3>Google Ads</h3><p>Personalised ads to local people searching Google.</p><div class="chs"><span class="ch2">Search Ads</span><span class="ch2">P Max Ads</span><span class="ch2">Ad Copy</span><span class="ch2">Landing Pages</span></div></div><div class="sc b" style="--a:#AC7F5E"><div class="lgs"><span class="lg"><svg viewBox="0 0 24 24"><defs><linearGradient id="igx" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#FEDA75"/><stop offset=".35" stop-color="#FA7E1E"/><stop offset=".6" stop-color="#D62976"/><stop offset=".85" stop-color="#962FBF"/><stop offset="1" stop-color="#4F5BD5"/></linearGradient></defs><rect x="2" y="2" width="20" height="20" rx="6" fill="url(#igx)"/><circle cx="12" cy="12" r="4.4" fill="none" stroke="#fff" stroke-width="1.9"/><circle cx="17.3" cy="6.7" r="1.2" fill="#fff"/></svg></span><span class="lg"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="11" fill="#1877F2"/><path d="M13.3 22v-7.6h2.5l.4-3h-2.9V9.5c0-.9.3-1.4 1.5-1.4h1.5V5.4c-.3 0-1.2-.1-2.2-.1-2.2 0-3.7 1.3-3.7 3.8v2.2H8v3h2.4V22z" fill="#fff"/></svg></span><span class="lg"><svg viewBox="0 0 24 24"><path d="M12 12c-2-3.2-3.8-5-6-5a4.6 4.6 0 0 0 0 10c2.2 0 4-1.8 6-5s3.8-5 6-5a4.6 4.6 0 0 1 0 10c-2.2 0-4-1.8-6-5z" fill="none" stroke="#0866FF" stroke-width="2.6" stroke-linejoin="round"/></svg></span></div><h3>Meta Ads</h3><p>Attention-grabbing ads on Instagram &amp; Facebook.</p><div class="chs"><span class="ch2">Landing Pages</span><span class="ch2">Videos</span><span class="ch2">Booking Ads</span><span class="ch2">Awareness</span></div></div><div class="wh"><svg viewBox="0 0 440 440" role="img" aria-label="Clinic Growth System: Google Ads, Meta Ads, Organic Search, Analytics and Reporting"><defs><clipPath id="hcx"><circle cx="220" cy="220" r="96"/></clipPath><filter id="hbx" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="26"/></filter><filter id="tsx"><feDropShadow dx="0" dy="1" stdDeviation="2" flood-color="#2a2520" flood-opacity=".5"/></filter></defs><path d="M6.1 215.0A214 214 0 0 1 215.0 6.1L215.0 112.1A108 108 0 0 0 112.1 215.0Z" fill="#B85C34"/><text x="106.2" y="102.2" text-anchor="middle" font-size="19" font-weight="700" fill="#fff" filter="url(#tsx)">Google</text><text x="106.2" y="125.2" text-anchor="middle" font-size="19" font-weight="700" fill="#fff" filter="url(#tsx)">Ads</text><path d="M225.0 6.1A214 214 0 0 1 433.9 215.0L327.9 215.0A108 108 0 0 0 225.0 112.1Z" fill="#AC7F5E"/><text x="333.8" y="102.2" text-anchor="middle" font-size="19" font-weight="700" fill="#fff" filter="url(#tsx)">Meta</text><text x="333.8" y="125.2" text-anchor="middle" font-size="19" font-weight="700" fill="#fff" filter="url(#tsx)">Ads</text><path d="M433.9 225.0A214 214 0 0 1 225.0 433.9L225.0 327.9A108 108 0 0 0 327.9 225.0Z" fill="#5A4636"/><text x="333.8" y="329.8" text-anchor="middle" font-size="19" font-weight="700" fill="#fff" filter="url(#tsx)">Analytics &amp;</text><text x="333.8" y="352.8" text-anchor="middle" font-size="19" font-weight="700" fill="#fff" filter="url(#tsx)">Reporting</text><path d="M215.0 433.9A214 214 0 0 1 6.1 225.0L112.1 225.0A108 108 0 0 0 215.0 327.9Z" fill="#D49A72"/><text x="106.2" y="329.8" text-anchor="middle" font-size="19" font-weight="700" fill="#fff" filter="url(#tsx)">Organic</text><text x="106.2" y="352.8" text-anchor="middle" font-size="19" font-weight="700" fill="#fff" filter="url(#tsx)">Search</text><g clip-path="url(#hcx)"><g filter="url(#hbx)"><rect x="112" y="112" width="108" height="108" fill="#B85C34"/><rect x="220" y="112" width="108" height="108" fill="#AC7F5E"/><rect x="220" y="220" width="108" height="108" fill="#5A4636"/><rect x="112" y="220" width="108" height="108" fill="#D49A72"/></g></g><text x="220" y="205" class="hb" text-anchor="middle" font-size="30" fill="#fff" filter="url(#tsx)" style="font-family:'Playfair Display',serif;font-weight:500">Clinic</text><text x="220" y="236" class="hb" text-anchor="middle" font-size="30" fill="#fff" filter="url(#tsx)" style="font-family:'Playfair Display',serif;font-weight:500">Growth</text><text x="220" y="267" class="hb" text-anchor="middle" font-size="30" fill="#fff" filter="url(#tsx)" style="font-family:'Playfair Display',serif;font-weight:500">System</text></svg></div><div class="sc c" style="--a:#D49A72"><div class="lgs"><span class="lg"><svg viewBox="0 0 24 24"><g fill="none" stroke-width="3.6"><path d="M17.66 6.34A8 8 0 0 0 4.48 9.26" stroke="#EA4335"/><path d="M4.48 9.26A8 8 0 0 0 6.34 17.66" stroke="#FBBC04"/><path d="M6.34 17.66A8 8 0 0 0 17.66 17.66" stroke="#34A853"/><path d="M17.66 17.66A8 8 0 0 0 20 12H12" stroke="#4285F4"/></g></svg></span><span class="lg"><svg viewBox="0 0 24 24"><path d="M12 1.5a7.5 7.5 0 0 0-7.5 7.5c0 5.5 7.5 13.5 7.5 13.5s7.5-8 7.5-13.5A7.5 7.5 0 0 0 12 1.5z" fill="#EA4335"/><circle cx="12" cy="9" r="2.8" fill="#fff"/></svg></span><span class="lg"><svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="6.8" fill="#fff" stroke="#4285F4" stroke-width="2.6"/><path d="M15 15l6 6" stroke="#4285F4" stroke-width="3" stroke-linecap="round"/><rect x="6.5" y="10" width="2" height="3.5" rx=".6" fill="#34A853"/><rect x="9.2" y="7.5" width="2" height="6" rx=".6" fill="#FBBC04"/><rect x="11.9" y="9" width="2" height="4.5" rx=".6" fill="#EA4335"/></svg></span></div><h3>Organic Search</h3><p>Showing up on Google, Maps and AI without ads.</p><div class="chs"><span class="ch2">Website</span><span class="ch2">AI Search</span><span class="ch2">Maps &amp; Reviews</span><span class="ch2">Blogs</span></div></div><div class="sc d" style="--a:#5A4636"><div class="lgs"><span class="lg"><svg viewBox="0 0 24 24"><rect x="15" y="2" width="6" height="20" rx="3" fill="#F9AB00"/><rect x="8.7" y="8.5" width="6" height="13.5" rx="3" fill="#E37400"/><circle cx="5" cy="19" r="3" fill="#E37400"/></svg></span><span class="lg"><svg viewBox="0 0 24 24"><path d="M12 1.5 22.5 12 12 22.5 1.5 12z" fill="#8AB4F8"/><path d="M12 6.5 17.5 12 12 17.5 6.5 12z" fill="#4285F4"/><circle cx="12" cy="12" r="2.2" fill="#fff"/></svg></span></div><h3>Analytics &amp; Reporting</h3><p>See what&rsquo;s working and plan based on data.</p><div class="chs"><span class="ch2">Dashboard</span><span class="ch2">Booking Tracking</span><span class="ch2">Analytics</span></div></div></div>
+</div></section>
+<!-- 15 -->
+<section class="slide sv n15"><div class="in">
+  <div class="col"><h2 class="h2">Social Media Ads</h2><p class="body">Get daily bookings on social media with simple, attention-grabbing catchy ads about specific injuries.</p>
+  <ul class="ticks"><li>Design and video editing.</li><li>Ad copywriting.</li><li>Landing page design.</li><li>Professional voiceovers.</li><li>Campaign management.</li></ul></div>
+  <div class="art"><img src="img/meta-ad-u.png" alt="Instagram ad, landing page and Meta results for Elite Health and Performance"></div>
+</div></section>
+<!-- 16 -->
+<section class="slide sv n16"><div class="in">
+  <div class="art"><img src="img/google-ad-u.png" alt="Google search ad and conversions table for Elite HP"></div>
+  <div class="col"><h2 class="h2">Google Ads</h2><p class="body">Get more daily bookings by showing relevant ads to people in the area searching Google for a physio.</p>
+  <ul class="ticks"><li>Landing page design.</li><li>Ad copywriting.</li><li>Technical optimisations.</li><li>Campaign management.</li></ul></div>
+</div></section>
+<!-- 17 -->
+<section class="slide sv n17"><div class="in">
+  <div class="col"><h2 class="h2">Search Engine Optimisation</h2><p class="body">Show up on page 1 of Google, outrank competitors and get new patients each week <em>without</em> spending money on ads.</p>
+  <ul class="ticks"><li>Get found on Google + Maps</li><li>Show up in ChatGPT + AI search</li><li>Fresh content every month</li><li>Outrank local competitors</li><li>Technical SEO + backlinks</li></ul></div>
+  <div class="art"><img src="img/seo-u.png" alt="SEO results: sessions chart, channel table and page quality score"></div>
+</div></section>
+
+<!-- NEW: timeline -->
+<section class="slide tl"><div class="in">
+  <h2 class="pf">Clinic Growth Timeline</h2>
+  <div class="tgrid"><div class="tc"><div class="tcard"><span class="tp">~1 Month</span><h3>Foundations</h3><p>Nothing in place. Goal is to get off the ground with a paid ads system. Cost per booking is higher while testing.</p><ul><li>Create marketing strategy</li><li>Build landing pages</li><li>Create videos</li><li>Set up tracking</li><li>Launch campaigns</li></ul></div><div class="tg"><div><b>Move On When:</b> Ads are live and initial bookings coming in.</div><span class="ta"><svg viewBox="0 0 20 20"><path d="M3 10H16M11 4.5L16.5 10L11 15.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div></div><div class="tc"><div class="tcard"><span class="tp">1-2 Months</span><h3>Momentum</h3><p>Ads have early traction. Goal is to find winning ads, then upgrade website, maps and reviews for organic search.</p><ul><li>Optimise ad campaigns</li><li>Upgrade website</li><li>Get more Google reviews</li><li>Fix technical SEO issues</li><li>Set up local business profiles</li></ul></div><div class="tg"><div><b>Move On When:</b> Bookings consistent, cost per booking is trending down.</div><span class="ta"><svg viewBox="0 0 20 20"><path d="M3 10H16M11 4.5L16.5 10L11 15.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div></div><div class="tc"><div class="tcard"><span class="tp">3-6 Months</span><h3>Growth</h3><p>Ads are profitable and SEO rankings are moving. Goal is to scale winning ads and expand website content.</p><ul><li>Scale winning ads</li><li>Create new ads</li><li>Expand website content</li><li>Write monthly blog content</li><li>Optimise everything from data</li></ul></div><div class="tg"><div><b>Move On When:</b> Cost per booking is steady and the team is filling up.</div><span class="ta"><svg viewBox="0 0 20 20"><path d="M3 10H16M11 4.5L16.5 10L11 15.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div></div><div class="tc"><div class="tcard"><span class="tp">3-6 Months</span><h3>Booked Out</h3><p>Everything is clicking and everyone is nearly at capacity. Both ads and SEO are strong. Can stay here or progress.</p><ul><li>Hire staff (optional)</li><li>Get owner off the tools</li><li>Create new ads</li><li>Rank for new locations/keywords</li><li>Launch experimental campaigns</li></ul></div><div class="tg"><div><b>Move On If:</b> You want to scale up with additional staff or a new clinic.</div><span class="ta dn"><svg viewBox="0 0 20 20"><path d="M3 10H16M11 4.5L16.5 10L11 15.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div></div></div>
+  <div class="tscale"><h3>Scale (Optional)</h3><p>Optional if you want to expand your business. Goal is to get new staff and/or clinics at capacity quickly.</p><ul><li>Hire new staff</li><li>Get new staff booked out</li><li>Rank in new locations</li><li>Repeat the process</li><li>Build your dream business!</li></ul></div>
+</div></section>
+<!-- 18 -->
+<section class="slide s18"><div class="in">
+  <div class="collage">
+    <div style="background-image:url(img/pdf-055.jpg)"></div><div style="background-image:url(img/pdf-056.jpg)"></div>
+    <div style="background-image:url(img/pdf-057.jpg)"></div><div style="background-image:url(img/pdf-058.jpg)"></div>
+  </div>
+  <div class="col">
+    <div class="kick">What makes us different</div>
+    <h2 class="h2">We do one thing, and we do it better than anyone: get allied health clinics <span class="gold-i">booked out.</span></h2>
+    <p class="body">We work exclusively with allied health clinics. That means we're not figuring things out on the fly. We already know what works, what to fix, and how to get you booked out faster.</p>
+    <h4>You’ll also love...</h4>
+    <ul class="ticks" style="margin-top:0">
+      <li>No lock in contracts → all month to month.</li><li>Risk-free → you only pay once it's working.</li><li>All inclusive → design, editing, copy and more</li><li>Support → great service and proactive support.</li><li>Exclusivity → we only work with one clinic per area</li>
+    </ul>
+  </div>
+</div></section>
+
+<!-- 19 -->
+
+
+<!-- 21 guarantee -->
+<section class="slide g"><div class="in">
+  <div class="col">
+    <div class="kick">Our guarantee</div>
+    <h2 class="h2">You don’t pay until it works.</h2>
+    <div class="body"><p>Words are nice, but you want proof. So we don't start your monthly fee until we've generated your first 5 bookings.</p>
+    <p><em>Not leads. Patient bookings in your calendar.</em></p>
+    <p><strong>And if things ever dip, we've got you covered.</strong> If ad results drop well below normal for a full month, and your budget, follow-up and availability are all on track, your next month is free.</p>
+    <p>We don't work with just anyone. We sent you this because you're exactly the type of clinic we know we can help, which is why we make your decision a no-brainer.</p></div>
+  </div>
+  <div class="ph" style="background-image:url(img/pdf-071.jpg)"></div>
+</div></section>
+<!-- 22 -->
+<section class="slide g r"><div class="in">
+  <div class="ph" style="background-image:url(img/summit-woman.png)"></div>
+  <div class="col">
+    <h2 class="h2" style="font-size:calc(36*var(--u)*var(--hs))">We're not the cheapest. We’re the team that <span class="gold-i">gets the result you want.</span></h2>
+    <div class="body" style="font-size:calc(24.5*var(--u))"><p>There are a lot of cheap agencies out there. But you don’t want <em>cheap</em>, you want <em>results</em>. That’s what we do.</p><p>Our system gets clinics booked out, consistently. We know what works because we've done it time and time again for a list of thriving allied health clinics.</p><p>You've probably seen patients go for the cheap option, only to end up on your table anyway. Why? Because you get the job done. Marketing's no different.</p><p>You can roll the dice on a cheap version if you want. Or, use a proven system, backed by a guarantee and no lock-in. If you want the latter - we’ve got you covered.</p></div>
+  </div>
+</div></section>
+
+<!-- 23 pricing -->
+<section class="slide s23"><div class="in">
+  <div class="pc"><div class="l">Ads only</div><div class="pr">$1500 <small>/ month</small></div><div class="n">+ GST. $1000 minimum ad spend required</div><p>Get new patients fast. Show up in front of people actively searching or scrolling, and turn them into booked appointments. No SEO included.</p>
+    <ul><li>Google Search &amp; Map ads</li><li>Instagram &amp; Facebook ads</li><li>Landing page designs + updates</li><li>Copy, design, video editing + voiceovers</li><li>Weekly ad optimisation + reporting</li></ul></div>
+  <div class="pc mid"><div class="tag">Save $6000 per year!</div><div class="l">Ads + SEO</div><div class="pr">$2500 <small>/ month</small></div><div class="n">+ GST. $1000 minimum ad spend required</div><p>The ultimate combo for a complete, long-lasting online presence that outshines competitors. Ads fuel fast growth, SEO builds long-term results and awareness.</p>
+    <ul><li>Everything from Ads Package</li><li>Everything from SEO Package</li><li>The best results and best value</li><li>Priority support + turnaround times</li><li>Everything you need in one place</li></ul></div>
+  <div class="pc"><div class="l">SEO only</div><div class="pr">$1500 <small>/ month</small></div><div class="n">+ GST. No ad spend needed</div><p>Show up on Google and make sure patients come to you, not competitors. Takes longer than ads to get results, but brings in patients without ad spend.</p>
+    <ul><li>Website upgrade + maintenance</li><li>Get found on Google + Maps</li><li>Show up in ChatGPT, Claude + AI</li><li>Monthly content written for you</li><li>Reviews and local listings handled</li></ul></div>
+</div></section>
+
+<!-- 24 -->
+<section class="slide s24"><div class="in">
+  <div class="ph" style="background-image:url(img/trainer-side.png)"></div>
+  <div class="col">
+    <h2 class="h2">Get set up for marketing success.</h2>
+    <div class="body"><p>Before launch, we build a high-performing marketing machine. We’ve spent years refining a system that’s about as close to bulletproof as you can get. It’s not just some pretty designs. Every element is built to convert and drive growth.</p></div>
+    <div class="two">
+      <div><h5>ADS SETUP | $500</h5><ul class="ticks"><li>Landing pages</li><li>Google + Meta ad copy</li><li>Video scripts + editing</li><li>Ad tracking setup</li><li>Google campaign setup</li><li>Meta campaign setup</li></ul></div>
+      <div><h5>SEO SETUP | $500</h5><ul class="ticks"><li>Website design upgrade</li><li>Keyword research</li><li>Google maps optimisation</li><li>Analytics + tracking setup</li><li>Fix all technical errors</li><li>Content plan</li></ul></div>
+    </div>
+  </div>
+</div></section>
+
+<!-- 25 -->
+<section class="slide s25"><div class="in">
+  <h2 class="h2">We Make It As Easy As Possible</h2>
+  <p class="intro body">Hiring an agency can often result in lengthy meetings, waiting months to see results, spending hours on content and dissecting huge reports. Not with us! We know you’re busy, and we give you maximum output for minimum time investment.</p>
+  <div class="it"><img src="img/pdf-074.jpg" alt=""><h3>Fast Onboarding</h3><p>Onboarding is faster than a Netflix episode. One 60 min kickoff call, then one email for you to share feedback on our drafts. That’s it!</p></div>
+  <div class="it"><img src="img/pdf-075.jpg" alt=""><h3>Fast Results</h3><p>No waiting months to get results. You’ll have improved marketing assets in 7 days, and patients in under 14 days.</p></div>
+  <div class="it"><img src="img/pdf-076.jpg" alt=""><h3>Easy Content</h3><p>No expensive shoots or time consuming content. All we need is few smartphone photos, and we’ll turn it into engaging ads.</p></div>
+  <div class="it"><img src="img/pdf-077.jpg" alt=""><h3>Easy Reporting</h3><p>No 20 page PDFs. We give short and sharp reports with only critical info. Just tell us your feedback and we do the rest!</p></div>
+</div></section>
+
+<!-- 26 -->
+<section class="slide s26"><div class="in">
+  <div class="col">
+    <h1 class="h1">We’re Ready<br>When You Are!</h1>
+    <div class="logo" style="margin:0"><img src="img/mm-logo.png" alt="Mastered Marketing"></div>
+  </div>
+  <div class="fr"><div style="background-image:url(img/desk.png)"></div></div>
+</div></section>
+
+<script src="data/case-studies.js"></script>
+<script>
+(function(){var m=location.search.match(/only=(\d+)/);if(m){var n=+m[1];var all=document.querySelectorAll('section.slide');all.forEach(function(e,i){if(i!==n-1)e.style.display='none'});document.documentElement.setAttribute('data-only',n)}})();
+const $=(s,r=document)=>r.querySelector(s);
+const money=n=>'$'+Number(n).toLocaleString('en-AU',{minimumFractionDigits:2,maximumFractionDigits:2});
+const int=n=>Number(n).toLocaleString('en-AU');
+const ICON={meta:'<img src="img/icon-meta.png" alt="">',google:'<img src="img/icon-google-ads.png" alt="">'};
+const short=n=>{n=n.replace(/Gen Acu/i,'General').replace(/Trial #\d+/i,'').replace(/\b(Sydney|Balmain|Hobart)\b/gi,'').replace(/&/g,'');const p=n.split('|').map(x=>x.trim()).filter(x=>x&&!/^(MM|Conversions|Conv|Bookings|Cliniko|Booking)$/i.test(x));if(p.length>1&&/^(Gladesville|Elite HP)$/i.test(p[0]))p.shift();return p.join(' | ')||n};
+const cleanSn=t=>t;
+function card(kind,title,label,rows,total,totalLabel,cur){
+  const fm=n=>(cur||'')+money(n);
+  return `<div class="card"><div class="ch">${ICON[kind]}${title}</div><table><thead><tr><th>${label}</th><th>Bookings</th><th><span class="fn">Cost per booking</span><span class="sn">Per booking</span></th></tr></thead><tbody>`+
+  rows.map(r=>`<tr><td><span class="fn">${r.name}</span><span class="sn">${short(r.name)}</span></td><td><span class="num">${int(r.bookings)}</span></td><td><span class="num">${fm(r.cpa)}</span></td></tr>`).join('')+
+  `<tr class="tot"><td><span class="fn">${totalLabel}</span><span class="sn">Total</span></td><td>${int(total.bookings)}</td><td>${fm(total.cpa)}</td></tr></tbody></table></div>`;
+}
+const norm=(rows)=>rows.map(r=>({name:r.campaign||r.name,bookings:r.bookings,cpa:r.cpa}));
+(window.CS_DATA?Promise.resolve(window.CS_DATA):fetch('data/case-studies.json').then(r=>r.json())).then(D=>{
+  const E=D.clients.elitehp;
+  /* Elite lifetime tables: from the approved PDF (Meta 1,374 + Google 1,293 = 2,667 bookings). Not in case-studies.json, re-pull from AdKit before changing. */
+  $('#elite-tables').innerHTML=card('meta','Meta Ads','Campaign',[{name:'MM | Cliniko Bookings | Bowen Hills',bookings:1155,cpa:51.44},{name:'MM | Cliniko Bookings | Toowong',bookings:183,cpa:56.00},{name:'MM | Cliniko Bookings | Coorparoo',bookings:36,cpa:54.86}],{bookings:1374,cpa:52.14},'All campaigns')+card('google','Google Ads','Clinic account',[{name:'Elite HP | Bowen Hills',bookings:856,cpa:49.92},{name:'Elite HP | Toowong',bookings:394,cpa:65.79},{name:'Elite HP | Coorparoo',bookings:43,cpa:93.00}],{bookings:1293,cpa:56.19},'All accounts','A');
+  document.querySelectorAll('.cs:not(.duo)').forEach(el=>{
+    const c=D.clients[el.dataset.client]; if(!c)return;
+    const key=el.dataset.client;const q=(c.quote&&c.quote.text)?c.quote:(key==='summit'?{text:'The upmost professionalism and dedication in helping our clinic. Very thorough, highly recommend.',name:'Ben',role:'Owner & Chiro'}:null); const total=c.headline.bookings; const note=(window.CS_NOTES&&window.CS_NOTES[key])||'';
+    const imgs={gladesville:['pdf-023.jpg','pdf-024.jpg'],heidelberg:['pdf-026.jpg','pdf-027.jpg'],aplus:['pdf-029.jpg','pdf-030.jpg'],village:['pdf-032.jpg','pdf-033.jpg'],summit:['pdf-035.jpg','pdf-036.jpg'],sunshine:['sunshine-team.webp'],momentum:['momentum-clinic.webp']}[el.dataset.client];
+    const g=c.google?card('google','Google Ads',c.google.rowLabel||'Campaign',norm(c.google.rows),{bookings:c.google.total.bookings,cpa:c.google.total.costPerBooking},'All campaigns','A'):'';
+    const m=c.meta?card('meta','Meta Ads','Campaign',norm(c.meta.rows),{bookings:c.meta.total.bookings,cpa:c.meta.total.costPerBooking},'All campaigns'):'';
+    if(!c.google)el.classList.add('one');
+    el.style.setProperty('--tw','calc('+({gladesville:640,heidelberg:659,aplus:673,village:679,summit:666,sunshine:673,momentum:673}[el.dataset.client]||673)+'*var(--u))');
+    el.innerHTML=`<div class="in">
+      <div class="top"><div class="who"><img src="img/${imgs[0]}" alt=""><div><h2>${c.name}</h2><small><span>${c.discipline}</span><i> | </i><span>${c.location}</span></small></div></div><div class="big">${int(total)}<small>BOOKINGS</small></div></div>
+      <div class="lft"><h3 class="hl">${note}</h3>
+        ${q?`<div class="qc"><div class="st">★★★★★</div><div class="q">“${q.text}”</div><div class="p">${imgs[1]?`<img src="img/${imgs[1]}" alt="">`:''}<div><b>${q.name}</b><span>${q.role}</span></div></div></div>`:''}</div>
+      <div class="tbl">${m}${g}</div></div>`;
+  });
+  document.querySelectorAll('.cs.duo').forEach(el=>{
+    const half=(key,img)=>{const c=D.clients[key];const m=card('meta','Meta Ads','Campaign',norm(c.meta.rows),{bookings:c.meta.total.bookings,cpa:c.meta.total.costPerBooking},'All campaigns');const g=card('google','Google Ads',c.google.rowLabel||'Campaign',norm(c.google.rows),{bookings:c.google.total.bookings,cpa:c.google.total.costPerBooking},'All campaigns','A');
+      return `<div class="half"><div class="top"><div class="who"><img src="img/${img}" alt=""><div><h2>${c.name}</h2><small><span>${c.discipline}</span><i> | </i><span>${c.location}</span></small></div></div><div class="big">${int(c.headline.bookings)}<small>BOOKINGS</small></div></div><h3 class="hl">${window.CS_NOTES[key]}</h3><div class="tb">${m}${g}</div></div>`};
+    el.innerHTML='<div class="in">'+half('sunshine','sunshine-team.webp')+half('momentum','momentum-clinic.webp')+'</div>';
+  });
+  document.querySelectorAll('.cs').forEach((e,i)=>{if(i%2)e.classList.add('alt')});
+});
+</script>
+</body>
+</html>
