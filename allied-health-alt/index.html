@@ -424,8 +424,19 @@ img{display:block;max-width:100%}
 .sys .in,.tl .in{padding-top:calc(97*var(--u))}
 .slide.cs,.slide.cs .in{min-height:0}.cs .in,.cs.duo .in{padding-bottom:calc(109*var(--u))}
 .slide.div+.slide.cs .in{padding-top:calc(97*var(--u))}
+.s24 .in>.ph,.s3 .in>.ph{margin:calc(60*var(--u))!important;border-radius:calc(30*var(--u))}
+.s18 .collage{margin:calc(60*var(--u)) calc(30*var(--u)) calc(60*var(--u)) calc(60*var(--u));height:auto;border-radius:calc(30*var(--u));overflow:hidden}
+.s2 .pic,.s1 .frame div,.s26 .fr div{border-radius:calc(24*var(--u))}
+.s1 .frame,.s26 .fr{border-radius:calc(30*var(--u))}
+.s1 .frame div,.s26 .fr div{border-radius:calc(22*var(--u))}
+@media (min-width:1100px){
+.slide.s1,.slide.s26{max-width:none;--u:calc(min(100cqw,1360px)/1440);min-height:calc(min(100cqw,1360px)*9/16)}
+.slide.s1{background:linear-gradient(90deg,var(--sand) 0 calc(50% - min(50%,680px) + min(100%,1360px)*.15),var(--cream) 0)}
+.slide.s26{background:linear-gradient(90deg,var(--cream) 0 calc(50% - min(50%,680px) + min(100%,1360px)*.785),#e6ddd0 0)}
+.s1 .in,.s26 .in{max-width:1360px;margin:0 auto;background:none;min-height:calc(min(100cqw,1360px)*9/16)}
+}
 .slide.div{max-width:none}.slide.div,.div .in{min-height:calc(min(100cqw,1360px)*9/16*.75)}
-.sys h2,.tl h2{font-size:calc(46*var(--u)*var(--hs));text-align:center;margin-bottom:calc(40*var(--u))}
+.sys h2,.tl h2{font-size:calc(46*var(--u)*var(--hs));text-align:center;margin-bottom:calc(64*var(--u))}
 .sys .mod{display:grid;grid-template-columns:calc(470*var(--u)) calc(380*var(--u)) calc(470*var(--u));grid-template-areas:"a w b" "c w d";gap:calc(32*var(--u)) calc(30*var(--u));align-items:center}
 .sys .sc.a{grid-area:a}.sys .sc.b{grid-area:b}.sys .sc.c{grid-area:c}.sys .sc.d{grid-area:d}
 .sys .wh{grid-area:w}.sys .wh text{font-size:19px}.sys .wh text.hb{font-size:31px}.sys .wh svg{display:block;width:100%;height:auto;font-family:'Archivo',sans-serif}
@@ -439,12 +450,12 @@ img{display:block;max-width:100%}
 .ch2{background:color-mix(in srgb,var(--a) 14%,#fff);color:var(--ink);border-radius:calc(30*var(--u));padding:calc(6*var(--u)) calc(11*var(--u));font-size:calc(14*var(--u));font-weight:600;white-space:nowrap}
 .tl .tgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:calc(16*var(--u)) calc(26*var(--u));width:100%}
 .tc{display:flex;flex-direction:column;gap:calc(14*var(--u))}
-.tcard{background:#fff;border:1px solid var(--line);border-radius:calc(18*var(--u));box-shadow:0 calc(4*var(--u)) calc(18*var(--u)) rgba(80,60,20,.06);padding:calc(20*var(--u)) calc(20*var(--u)) calc(22*var(--u));flex:1}
+.tcard{background:#fff;border:1px solid var(--line);border-radius:calc(18*var(--u));box-shadow:0 calc(4*var(--u)) calc(18*var(--u)) rgba(80,60,20,.06);padding:calc(22*var(--u)) calc(20*var(--u)) calc(16*var(--u));flex:1}
 .tp{display:inline-block;background:var(--dark);color:#fff;border-radius:calc(5*var(--u));padding:calc(3*var(--u)) calc(11*var(--u));font-size:calc(13.5*var(--u));font-weight:600;margin-bottom:calc(10*var(--u))}
-.tcard h3{font-size:calc(28*var(--u));line-height:1.2;margin-bottom:calc(8*var(--u))}
-.tcard p{font-size:calc(14.5*var(--u));line-height:1.45;color:var(--grey);margin-bottom:calc(12*var(--u))}
+.tcard h3{font-size:calc(28*var(--u));line-height:1.2;margin-bottom:calc(14*var(--u))}
+.tcard p{font-size:calc(14.5*var(--u));line-height:1.45;color:var(--grey);margin-bottom:calc(22*var(--u))}
 .tcard ul,.tscale ul{list-style:none}
-.tcard li,.tscale li{position:relative;padding-left:calc(24*var(--u));font-size:calc(15.5*var(--u));color:var(--ink);margin-bottom:calc(7*var(--u));white-space:nowrap}
+.tcard li,.tscale li{position:relative;padding-left:calc(24*var(--u));font-size:calc(15.5*var(--u));color:var(--ink);margin-bottom:calc(12*var(--u));white-space:nowrap}
 .tcard li::before,.tscale li::before{content:"";position:absolute;left:calc(3*var(--u));top:calc(3*var(--u));width:calc(6*var(--u));height:calc(11*var(--u));border:solid #3a3530;border-width:0 calc(2.2*var(--u)) calc(2.2*var(--u)) 0;transform:rotate(40deg)}
 .tg{position:relative;background:#fff;border:1px solid var(--line);border-radius:calc(14*var(--u));padding:calc(14*var(--u)) calc(16*var(--u));font-size:calc(15*var(--u));line-height:1.4;color:var(--ink);text-align:center;min-height:calc(66*var(--u));display:flex;align-items:center;justify-content:center}
 .tg b{color:var(--gold);font-weight:700}
@@ -572,7 +583,7 @@ img{display:block;max-width:100%}
 </div></section>
 <!-- 15 -->
 <section class="slide sv n15"><div class="in">
-  <div class="col"><h2 class="h2">Social Media Ads</h2><p class="body">Get daily bookings on social media with simple, attention-grabbing catchy ads about specific injuries.</p>
+  <div class="col"><h2 class="h2">Meta Ads</h2><p class="body">Get daily bookings on social media with simple, attention-grabbing catchy ads about specific injuries.</p>
   <ul class="ticks"><li>Design and video editing.</li><li>Ad copywriting.</li><li>Landing page design.</li><li>Professional voiceovers.</li><li>Campaign management.</li></ul></div>
   <div class="art"><img src="img/meta-ad-u.png" alt="Instagram ad, landing page and Meta results for Elite Health and Performance"></div>
 </div></section>
